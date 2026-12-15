@@ -54,12 +54,12 @@ Research Grants and Fellowships
 **External**
 * **Mar 2024 – present**: "Examining the 'Securitization' of Migration Using Gaming Simulation Techniques" (Principal Investigator, JPY 294,000)
 * **Apr 2025 – present**: RARA Student Fellow, Ritsumeikan Advanced Research Academy (supported by JST SPRING: Support for Pioneering Research Initiated by the Next Generation)
-* **Aug – Oct 2025**: ANU–RU Visiting Researcher's Program (AUD 10,000)
 
 **Internal (Ritsumeikan University)**
 * **Sep 2026 – Feb 2027**: Research Grant, Policy Science Association (Principal Investigator)
 * **Apr 2026 – Mar 2027**: Ritsumeikan University Graduate School Research Encouragement Scholarship A
 * **Sep 2025 – Feb 2026**: Research Grant, Policy Science Association (Co-investigator)
+* **Aug – Oct 2025**: ANU–RU Visiting Researcher's Program (AUD 10,000)
 * **Apr 2025 – Mar 2026**: Ritsumeikan University Graduate School Research Encouragement Scholarship A
 * **Sep 2024 – Feb 2025**: Research Grant, Policy Science Association (Principal Investigator)
 * **Sep 2023 – Feb 2024**: Research Grant, Policy Science Association (Principal Investigator)
