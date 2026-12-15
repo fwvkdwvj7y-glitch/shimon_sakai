@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Fieldwork"
+title: "From the Field"
 permalink: /fieldwork/
 author_profile: true
 ---
