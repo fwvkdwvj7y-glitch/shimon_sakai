@@ -45,9 +45,8 @@ Presentations and Talks
 
 Teaching
 ======
-**Lecturer**
-* **Fall 2024 – present**: Peace and Democracy (Ritsumeikan University)
-* **Spring 2026 – present**: International Politics (Kyoto Prefectural University; joint course with Kyoto Prefectural University of Medicine and Kyoto Institute of Technology)
+* **Spring 2026 – present**: International Politics (Kyoto Prefectural University; joint course with Kyoto Prefectural University of Medicine and Kyoto Institute of Technology), Part-time Lecturer
+* **Fall 2024 – present**: Peace and Democracy (Ritsumeikan University), Teaching Fellow
 
 Research Grants and Fellowships
 ======
