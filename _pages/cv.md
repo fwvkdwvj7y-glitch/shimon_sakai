@@ -49,11 +49,6 @@ Teaching
 * **Fall 2024 – present**: Peace and Democracy (Ritsumeikan University)
 * **Spring 2026 – present**: International Politics (Kyoto Prefectural University; joint course with Kyoto Prefectural University of Medicine and Kyoto Institute of Technology)
 
-**Teaching Assistant**
-* **Fall 2025**: Cross Border Policy Issue (Ritsumeikan University)
-* **Spring 2024**: Japan's Territory and Borders (Ritsumeikan University)
-* **Fall 2022**: International Politics (Kobe University)
-
 Research Grants and Fellowships
 ======
 **External**
