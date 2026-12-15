@@ -21,7 +21,7 @@ Positions
 ======
 * **Apr 2026 – present**: Part-time Lecturer, Kyoto Prefectural University
 * **Mar 2026 – present**: Affiliated Researcher, Mongolia Institute, College of Asia and the Pacific, Australian National University
-* **Apr 2025 – present**: RARA Student Fellow (JST Support for Pioneering Research Initiated by the Next Generation, SPRING)
+* **Apr 2025 – present**: RARA Student Fellow, Ritsumeikan Advanced Research Academy (supported by JST SPRING: Support for Pioneering Research Initiated by the Next Generation)
 * **Sep 2024 – present**: Teaching Fellow, College of Policy Science, Ritsumeikan University
 * **Apr 2023 – present**: Teaching Assistant, College of Policy Science, Ritsumeikan University
 * **Aug – Oct 2025**: Visiting Fellow, Coral Bell School of Asia Pacific Affairs, College of Asia and the Pacific, Australian National University
@@ -67,7 +67,7 @@ Research Grants and Fellowships
 ======
 **External**
 * **Mar 2024 – present**: "Examining the 'Securitization' of Migration Using Gaming Simulation Techniques" (Principal Investigator, JPY 294,000)
-* **Apr 2025 – present**: RARA Student Fellow (JST Support for Pioneering Research Initiated by the Next Generation, SPRING)
+* **Apr 2025 – present**: RARA Student Fellow, Ritsumeikan Advanced Research Academy (supported by JST SPRING: Support for Pioneering Research Initiated by the Next Generation)
 * **Aug – Oct 2025**: ANU–RU Visiting Researcher's Program (AUD 10,000)
 
 **Internal (Ritsumeikan University)**
