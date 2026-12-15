@@ -20,6 +20,7 @@ Education
 Positions
 ======
 * **Apr 2026 – present**: Part-time Lecturer, Kyoto Prefectural University
+* **Mar 2026 – present**: The Research and Development Institute of Regional Information, Ritsumeikan University
 * **Mar 2026 – present**: Affiliate, Mongolia Institute, College of Asia and the Pacific, Australian National University
 * **Apr 2025 – present**: RARA Student Fellow, Ritsumeikan Advanced Research Academy (supported by JST SPRING: Support for Pioneering Research Initiated by the Next Generation)
 * **Sep 2024 – present**: Teaching Fellow, College of Policy Science, Ritsumeikan University
