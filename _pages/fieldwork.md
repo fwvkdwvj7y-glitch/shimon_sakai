@@ -16,6 +16,12 @@ Photos from places I have visited for fieldwork and research.
   <figcaption>Visit to the OSCE headquarters in Vienna (February 25, 2026)</figcaption>
 </figure>
 
+## Canberra, Australia
+
+<a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-1.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-1.jpg" alt="A tank on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
+<a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg" alt="Armoured vehicles on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
+<p><em>Visit to the Australian War Memorial (August 2025)</em></p>
+
 ## Ulaanbaatar, Mongolia
 
 <a href="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg" alt="Tanks on display at the Mongolian Military Museum" style="width:100%; margin-bottom:0.5em;"></a>
