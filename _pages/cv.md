@@ -51,9 +51,7 @@ Teaching
 
 **Teaching Assistant**
 * **Fall 2025**: Cross Border Policy Issue (Ritsumeikan University)
-* **Spring 2024 – Spring 2025**: Gaming Simulation (Ritsumeikan University)
 * **Spring 2024**: Japan's Territory and Borders (Ritsumeikan University)
-* **Spring 2023 – Spring 2024**: Crisis Management Simulation (Ritsumeikan University)
 * **Spring 2023 – Spring 2024**: Peace and Democracy (Ritsumeikan University)
 * **Spring 2022 – Spring 2026**: Basic Seminar (Ritsumeikan University)
 * **Spring 2022**: International Public Policy (Ritsumeikan University)
