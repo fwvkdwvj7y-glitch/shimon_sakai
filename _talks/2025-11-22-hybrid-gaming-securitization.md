@@ -3,7 +3,7 @@ title: 'Active Use of Hybrid Techniques in Gaming Simulation: The Case of a Game
 collection: 'talks'
 type: 'Conference presentation (in Japanese)'
 permalink: '/talks/2025-11-22-hybrid-gaming-securitization'
-venue: 'Japan Association of Simulation and Gaming'
+venue: 'Japan Association of Simulation and Gaming (JASAG)'
 date: 2025-11-22
 location: 'Japan'
 ---
