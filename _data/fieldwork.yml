@@ -1,10 +1,28 @@
 # Photo page data (newest first). Each group = photos sharing one caption.
+- place: Prague, Czech Republic
+  groups:
+  - caption: Visit to the OSCE Prague office (March 4, 2026)
+    photos:
+    - file: 2026-03-osce-prague-1.jpg
+      alt: The OSCE Prague office building with an OSCE banner
+  - caption: A pub in the Bubeneč district of Prague (March 4, 2026)
+    photos:
+    - file: 2026-03-prague-bubenec-pub.jpg
+      alt: A traditional pub with outdoor benches in Bubeneč, Prague
 - place: Vienna, Austria
   groups:
   - caption: Visit to the OSCE headquarters in Vienna (February 25, 2026)
     photos:
     - file: 2026-02-osce-vienna.jpg
       alt: OSCE flags in front of the Hofburg, Vienna
+- place: Zhukov Monument, Ulaanbaatar
+  groups:
+  - caption: The Zhukov monument in Ulaanbaatar (December 17, 2025)
+    photos:
+    - file: 2025-12-zhukov-monument-1.jpg
+      alt: A decorated New Year tree in the square with the Zhukov monument behind it
+    - file: 2025-12-zhukov-monument-2.jpg
+      alt: Bust of Marshal Georgy Zhukov on a red granite monument
 - place: Canberra, Australia
   groups:
   - caption: Visit to the Australian War Memorial (August 2025)
@@ -13,6 +31,34 @@
       alt: A tank on display outside the Australian War Memorial
     - file: 2025-08-australian-war-memorial-2.jpg
       alt: Armoured vehicles on display outside the Australian War Memorial
+- place: Erenhot, Inner Mongolia, China
+  groups:
+  - caption: Erenhot, Inner Mongolia Autonomous Region, China (June 25, 2025)
+    photos:
+    - file: 2025-06-erenhot-1.jpg
+      alt: The Erenhot border port entry building
+    - file: 2025-06-erenhot-2.jpg
+      alt: A street in Erenhot lined with shops and hotels
+    - file: 2025-06-erenhot-3.jpg
+      alt: A no-parking sign and surveillance cameras on a street in Erenhot
+- place: Ulaanbaatar to Zamyn-Üüd, Mongolia
+  groups:
+  - caption: Traveling overnight by sleeper train from Ulaanbaatar to Zamyn-Üüd (June 24, 2025)
+    photos:
+    - file: 2025-06-sleeper-train-1.jpg
+      alt: Side of a sleeper carriage bound for Ulaanbaatar
+    - file: 2025-06-sleeper-train-2.jpg
+      alt: Corridor of the sleeper train
+    - file: 2025-06-sleeper-train-3.jpg
+      alt: Grassland with a river and a ger seen from the train
+    - file: 2025-06-sleeper-train-4.jpg
+      alt: The train winding through the hills
+    - file: 2025-06-sleeper-train-5.jpg
+      alt: Passengers on the platform at night during a stop
+  - caption: On the platform at Zamyn-Üüd (June 25, 2025)
+    photos:
+    - file: 2025-06-zamyn-uud-platform.jpg
+      alt: The platform and station buildings at Zamyn-Üüd
 - place: Sükhbaatar Square, Ulaanbaatar
   groups:
   - caption: Preparations underway at Sükhbaatar Square for the visit of the President of Uzbekistan (June 24, 2025)
