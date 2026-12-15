@@ -22,6 +22,12 @@ Photos from places I have visited for fieldwork and research.
 <a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg" alt="Armoured vehicles on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
 <p><em>Visit to the Australian War Memorial (August 2025)</em></p>
 
+## Darkhan, Mongolia
+
+<a href="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-1.jpg" alt="The entrance road of a hotel in Darkhan" style="width:100%; margin-bottom:0.5em;"></a>
+<a href="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-2.jpg" alt="A meeting room in a hotel in Darkhan" style="width:100%; margin-bottom:0.5em;"></a>
+<p><em>A hotel in Darkhan where I stopped on the way to Sükhbaatar in northern Mongolia (March 1, 2024)</em></p>
+
 ## Ulaanbaatar, Mongolia
 
 <a href="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg" alt="Tanks on display at the Mongolian Military Museum" style="width:100%; margin-bottom:0.5em;"></a>
