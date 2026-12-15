@@ -26,7 +26,7 @@ Positions
 * **Sep 2024 – present**: Teaching Fellow, College of Policy Science, Ritsumeikan University
 * **Apr 2023 – present**: Teaching Assistant, College of Policy Science, Ritsumeikan University
 * **Aug – Oct 2025**: Visiting Fellow, Coral Bell School of Asia Pacific Affairs, College of Asia and the Pacific, Australian National University
-* **May – Nov 2025**: Research Assistant, OIC Research Organization, Ritsumeikan University
+* **May 2025 – present**: Research Assistant, OIC Research Organization, Ritsumeikan University
 
 Awards
 ======
