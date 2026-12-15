@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Shimon Sakai / Site Title"
+title                    : "Shimon Sakai"
 title_separator          : "-"
 name                     : &name "Shimon Sakai"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Shimon Sakai's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://fwvkdwvj7y-glitch.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/shimon sakai" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Shimon Sakai"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Ph.D. Student in Policy Science"
   location         : "Japan"
   employer         : "Ritsumeikan UNiversity"
   uri              : # URL
