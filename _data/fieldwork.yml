@@ -1,0 +1,75 @@
+# Photo page data (newest first). Each group = photos sharing one caption.
+- place: Vienna, Austria
+  groups:
+  - caption: Visit to the OSCE headquarters in Vienna (February 25, 2026)
+    photos:
+    - file: 2026-02-osce-vienna.jpg
+      alt: OSCE flags in front of the Hofburg, Vienna
+- place: Canberra, Australia
+  groups:
+  - caption: Visit to the Australian War Memorial (August 2025)
+    photos:
+    - file: 2025-08-australian-war-memorial-1.jpg
+      alt: A tank on display outside the Australian War Memorial
+    - file: 2025-08-australian-war-memorial-2.jpg
+      alt: Armoured vehicles on display outside the Australian War Memorial
+- place: Sükhbaatar Square, Ulaanbaatar
+  groups:
+  - caption: Preparations underway at Sükhbaatar Square for the visit of the President of Uzbekistan (June 24, 2025)
+    photos:
+    - file: 2025-06-sukhbaatar-square.jpg
+      alt: Preparations at Sükhbaatar Square
+- place: Sükhbaatar, Mongolia
+  groups:
+  - caption: Freight train seen from a nearby vantage point, Sükhbaatar, northern Mongolia (March 1, 2024)
+    photos:
+    - file: 2024-03-sukhbaatar-1.jpg
+      alt: Freight train at Sükhbaatar
+  - caption: A train entering Sükhbaatar Station, northern Mongolia (March 1, 2024)
+    photos:
+    - file: 2024-03-sukhbaatar-2.jpg
+      alt: Train entering Sükhbaatar Station
+- place: Altanbulag, Mongolia
+  groups:
+  - caption: Visit to the Altanbulag Free Trade Zone, northern Mongolia (March 1, 2024)
+    photos:
+    - file: 2024-03-altanbulag-1.jpg
+      alt: Altanbulag Free Trade Zone
+    - file: 2024-03-altanbulag-2.jpg
+      alt: Altanbulag Free Trade Zone
+    - file: 2024-03-altanbulag-3.jpg
+      alt: Altanbulag Free Trade Zone
+- place: Darkhan, Mongolia
+  groups:
+  - caption: A hotel in Darkhan where I stopped on the way to Sükhbaatar in northern Mongolia (March 1, 2024)
+    photos:
+    - file: 2024-03-darkhan-hotel-1.jpg
+      alt: The entrance road of a hotel in Darkhan
+    - file: 2024-03-darkhan-hotel-2.jpg
+      alt: A meeting room in a hotel in Darkhan
+- place: Ulaanbaatar, Mongolia
+  groups:
+  - caption: Visit to the Mongolian Military Museum (February 28, 2024)
+    photos:
+    - file: 2024-02-mongolian-military-museum-1.jpg
+      alt: Tanks on display at the Mongolian Military Museum
+    - file: 2024-02-mongolian-military-museum-2.jpg
+      alt: A jet fighter and a surface-to-air missile at the Mongolian Military Museum
+    - file: 2024-02-mongolian-military-museum-3.jpg
+      alt: A missile launcher at the Mongolian Military Museum
+- place: Kadena Air Base, Okinawa, Japan
+  groups:
+  - caption: Photographed at Kadena Air Base, U.S. Air Force in Japan (September 14, 2023)
+    photos:
+    - file: 2023-09-kadena-air-base-1.jpg
+      alt: Two fighter jets taxiing at Kadena Air Base
+    - file: 2023-09-kadena-air-base-2.jpg
+      alt: Two F-35 fighter jets on approach to Kadena Air Base
+  - caption: Photographed at Kadena Air Base, U.S. Air Force in Japan (January 25, 2023)
+    photos:
+    - file: 2023-01-kadena-air-base-1.jpg
+      alt: Four fighter jets in formation over Kadena Air Base
+    - file: 2023-01-kadena-air-base-2.jpg
+      alt: A tanker aircraft taking off from Kadena Air Base
+    - file: 2023-01-kadena-air-base-3.jpg
+      alt: A fighter jet in flight over Kadena Air Base
