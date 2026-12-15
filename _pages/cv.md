@@ -43,10 +43,6 @@ Presentations and Talks
   {% include archive-single-talk-cv.html  %}
 {% endfor %}</ul>
 
-Moderation
-======
-* Sakai, Shimon (2025, April 17). *Youth Insights: Navigating Mongolia-Japan Relations*. The 2nd Ritsumeikan University–MINASS Club Workshop.
-
 Teaching
 ======
 **Lecturer**
