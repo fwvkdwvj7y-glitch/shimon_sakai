@@ -7,68 +7,71 @@ author_profile: true
 
 {% include base_path %}
 
-Photos from places I have visited for fieldwork and research.
+Photos from places I have visited for fieldwork and research. Click a photo to enlarge it.
 
-## Vienna, Austria
+<style>
+.fw-group { margin-bottom: 1.2em; }
+.fw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px; }
+.fw-grid a { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: #eee; }
+.fw-grid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .2s; }
+.fw-grid a:hover img { transform: scale(1.04); }
+.fw-cap { font-size: 0.85em; font-style: italic; margin: 0.4em 0 0; }
+#fw-lb { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.92); color: #fff; flex-direction: column; align-items: center; justify-content: center; }
+#fw-lb.open { display: flex; }
+#fw-lb img { max-width: 94vw; max-height: 82vh; object-fit: contain; }
+#fw-lb .fw-lbcap { margin-top: .8em; max-width: 90vw; text-align: center; font-size: .95em; }
+#fw-lb button { position: absolute; background: none; border: 0; color: #fff; font-size: 2.4rem; cursor: pointer; padding: .2em .4em; line-height: 1; }
+#fw-lb .fw-x { top: 8px; right: 12px; }
+#fw-lb .fw-prev { left: 8px; top: 50%; }
+#fw-lb .fw-next { right: 8px; top: 50%; }
+</style>
 
-<figure>
-  <a href="{{ base_path }}/images/fieldwork/2026-02-osce-vienna.jpg"><img src="{{ base_path }}/images/fieldwork/2026-02-osce-vienna.jpg" alt="OSCE flags in front of the Hofburg, Vienna" style="width:100%;"></a>
-  <figcaption>Visit to the OSCE headquarters in Vienna (February 25, 2026)</figcaption>
-</figure>
+{% for section in site.data.fieldwork %}
+## {{ section.place }}
 
-## Canberra, Australia
+{% for group in section.groups %}
+<div class="fw-group">
+  <div class="fw-grid">
+  {% for p in group.photos %}
+    <a href="{{ base_path }}/images/fieldwork/{{ p.file }}" data-caption="{{ section.place }}: {{ group.caption | escape }}"><img src="{{ base_path }}/images/fieldwork/{{ p.file }}" alt="{{ p.alt | escape }}" loading="lazy"></a>
+  {% endfor %}
+  </div>
+  <p class="fw-cap">{{ group.caption }}</p>
+</div>
+{% endfor %}
+{% endfor %}
 
-<a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-1.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-1.jpg" alt="A tank on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg" alt="Armoured vehicles on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
-<p><em>Visit to the Australian War Memorial (August 2025)</em></p>
+<div id="fw-lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="fw-x" aria-label="Close">&times;</button>
+  <button class="fw-prev" aria-label="Previous">&#8249;</button>
+  <img alt="">
+  <div class="fw-lbcap"></div>
+  <button class="fw-next" aria-label="Next">&#8250;</button>
+</div>
 
-## Sükhbaatar Square, Ulaanbaatar
-
-<a href="{{ base_path }}/images/fieldwork/2025-06-sukhbaatar-square.jpg"><img src="{{ base_path }}/images/fieldwork/2025-06-sukhbaatar-square.jpg" alt="Preparations at Sükhbaatar Square" style="width:100%; margin-bottom:0.5em;"></a>
-
-<p><em>Preparations underway at Sükhbaatar Square for the visit of the President of Uzbekistan (June 24, 2025)</em></p>
-
-## Sükhbaatar, Mongolia
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-1.jpg" alt="Freight train at Sükhbaatar" style="width:100%; margin-bottom:0.5em;"></a>
-
-<p><em>Freight train seen from a nearby vantage point, Sükhbaatar, northern Mongolia (March 1, 2024)</em></p>
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-2.jpg" alt="Train entering Sükhbaatar Station" style="width:100%; margin-bottom:0.5em;"></a>
-
-<p><em>A train entering Sükhbaatar Station, northern Mongolia (March 1, 2024)</em></p>
-
-## Altanbulag, Mongolia
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-altanbulag-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-altanbulag-1.jpg" alt="Altanbulag Free Trade Zone" style="width:100%; margin-bottom:0.5em;"></a>
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-altanbulag-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-altanbulag-2.jpg" alt="Altanbulag Free Trade Zone" style="width:100%; margin-bottom:0.5em;"></a>
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-altanbulag-3.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-altanbulag-3.jpg" alt="Altanbulag Free Trade Zone" style="width:100%; margin-bottom:0.5em;"></a>
-
-<p><em>Visit to the Altanbulag Free Trade Zone, northern Mongolia (March 1, 2024)</em></p>
-
-## Darkhan, Mongolia
-
-<a href="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-1.jpg" alt="The entrance road of a hotel in Darkhan" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-darkhan-hotel-2.jpg" alt="A meeting room in a hotel in Darkhan" style="width:100%; margin-bottom:0.5em;"></a>
-<p><em>A hotel in Darkhan where I stopped on the way to Sükhbaatar in northern Mongolia (March 1, 2024)</em></p>
-
-## Ulaanbaatar, Mongolia
-
-<a href="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-1.jpg" alt="Tanks on display at the Mongolian Military Museum" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-2.jpg" alt="A jet fighter and a surface-to-air missile at the Mongolian Military Museum" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-3.jpg"><img src="{{ base_path }}/images/fieldwork/2024-02-mongolian-military-museum-3.jpg" alt="A missile launcher at the Mongolian Military Museum" style="width:100%; margin-bottom:0.5em;"></a>
-<p><em>Visit to the Mongolian Military Museum (February 28, 2024)</em></p>
-
-
-## Kadena Air Base, Okinawa, Japan
-
-<a href="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-1.jpg"><img src="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-1.jpg" alt="Two fighter jets taxiing at Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-2.jpg"><img src="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-2.jpg" alt="Two F-35 fighter jets on approach to Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
-<p><em>Photographed at Kadena Air Base, U.S. Air Force in Japan (September 14, 2023)</em></p>
-
-<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-1.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-1.jpg" alt="Four fighter jets in formation over Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-2.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-2.jpg" alt="A tanker aircraft taking off from Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
-<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-3.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-3.jpg" alt="A fighter jet in flight over Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
-<p><em>Photographed at Kadena Air Base, U.S. Air Force in Japan (January 25, 2023)</em></p>
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.fw-grid a'));
+  var lb = document.getElementById('fw-lb'), img = lb.querySelector('img'), cap = lb.querySelector('.fw-lbcap'), cur = 0;
+  function show(i) {
+    cur = (i + links.length) % links.length;
+    img.src = links[cur].href;
+    img.alt = links[cur].querySelector('img').alt;
+    cap.textContent = links[cur].getAttribute('data-caption') + '  (' + (cur + 1) + ' / ' + links.length + ')';
+  }
+  function close() { lb.classList.remove('open'); img.src = ''; }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); show(i); lb.classList.add('open'); });
+  });
+  lb.querySelector('.fw-x').onclick = close;
+  lb.querySelector('.fw-prev').onclick = function (e) { e.stopPropagation(); show(cur - 1); };
+  lb.querySelector('.fw-next').onclick = function (e) { e.stopPropagation(); show(cur + 1); };
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+</script>
