@@ -73,7 +73,3 @@ Languages
 ======
 * Japanese (native)
 * English: EF SET 68/100, C1 Advanced (November 11, 2025)
-
-Other Activities
-======
-* **September 25, 2026**: Poster presentation, "Future PhD Fest 2026"
