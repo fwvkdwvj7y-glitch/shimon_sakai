@@ -66,13 +66,12 @@ Research Grants and Fellowships
 
 Service
 ======
-* **2025**: Organizing Committee Member, Peace Studies Association of Japan
-* **2024**: Organizing Committee Member, Japan Association for Comparative Politics
+* **2025**: Organizing Committee Member (Annual Meeting), Peace Studies Association of Japan
+* **2024**: Organizing Committee Member (Annual Meeting), Japan Association for Comparative Politics
 
 Interpreting
 ======
 * **December 10, 2025**: Interview with Dr. Charlotte Grech-Madin
-* **December 7, 2023**: Interview with Prof. Loreta Skurvydaite
 
 Languages
 ======
