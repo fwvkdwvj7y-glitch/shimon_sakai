@@ -23,7 +23,6 @@ repository               : "fwvkdwvj7y-glitch/shimon_sakai"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
   name             : "Shimon Sakai"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Student in Policy Science"
