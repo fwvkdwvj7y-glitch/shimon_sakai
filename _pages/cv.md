@@ -29,7 +29,7 @@ Positions
 
 Awards
 ======
-* **2023**: Award for Gaming Special Works, International Simulation and Gaming Association (October 8, 2023)
+* **2023**: Award for Gaming Special Works, International Simulation and Gaming Association (ISAGA) (October 8, 2023)
 
 Publications
 ======
