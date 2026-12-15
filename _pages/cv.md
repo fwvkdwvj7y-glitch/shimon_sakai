@@ -69,10 +69,6 @@ Service
 * **2025**: Organizing Committee Member (Annual Meeting), Peace Studies Association of Japan
 * **2024**: Organizing Committee Member (Annual Meeting), Japan Association for Comparative Politics
 
-Interpreting
-======
-* **December 10, 2025**: Interview with Dr. Charlotte Grech-Madin
-
 Languages
 ======
 * Japanese (native)
@@ -80,5 +76,4 @@ Languages
 
 Other Activities
 ======
-* **2026 – March 2029**: ADB Sovereign Project, Aimags and Soums Green Regional Development Investment Program (Joint Venture of Biomass Research Co., Ltd. and AES Lab, Inc.)
 * **September 25, 2026**: Poster presentation, "Future PhD Fest 2026"
