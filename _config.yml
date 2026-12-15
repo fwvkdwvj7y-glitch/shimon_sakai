@@ -86,8 +86,6 @@ author:
 publication_category:
   manuscripts:
     title: 'Journal Articles'
-  books:
-    title: 'Book Chapters'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
