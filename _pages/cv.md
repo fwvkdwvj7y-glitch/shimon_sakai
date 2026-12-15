@@ -52,9 +52,6 @@ Teaching
 **Teaching Assistant**
 * **Fall 2025**: Cross Border Policy Issue (Ritsumeikan University)
 * **Spring 2024**: Japan's Territory and Borders (Ritsumeikan University)
-* **Spring 2023 – Spring 2024**: Peace and Democracy (Ritsumeikan University)
-* **Spring 2022 – Spring 2026**: Basic Seminar (Ritsumeikan University)
-* **Spring 2022**: International Public Policy (Ritsumeikan University)
 * **Fall 2022**: International Politics (Kobe University)
 
 Research Grants and Fellowships
