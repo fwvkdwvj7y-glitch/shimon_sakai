@@ -22,6 +22,16 @@ Photos from places I have visited for fieldwork and research.
 <a href="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg"><img src="{{ base_path }}/images/fieldwork/2025-08-australian-war-memorial-2.jpg" alt="Armoured vehicles on display outside the Australian War Memorial" style="width:100%; margin-bottom:0.5em;"></a>
 <p><em>Visit to the Australian War Memorial (August 2025)</em></p>
 
+## Sükhbaatar, Mongolia
+
+<a href="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-1.jpg" alt="Freight train at Sükhbaatar" style="width:100%; margin-bottom:0.5em;"></a>
+
+<p><em>Freight train seen from a nearby vantage point, Sükhbaatar, northern Mongolia (March 1, 2024)</em></p>
+
+<a href="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-2.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-sukhbaatar-2.jpg" alt="Train entering Sükhbaatar Station" style="width:100%; margin-bottom:0.5em;"></a>
+
+<p><em>A train entering Sükhbaatar Station, northern Mongolia (March 1, 2024)</em></p>
+
 ## Altanbulag, Mongolia
 
 <a href="{{ base_path }}/images/fieldwork/2024-03-altanbulag-1.jpg"><img src="{{ base_path }}/images/fieldwork/2024-03-altanbulag-1.jpg" alt="Altanbulag Free Trade Zone" style="width:100%; margin-bottom:0.5em;"></a>
