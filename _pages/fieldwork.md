@@ -11,7 +11,9 @@ Photos from places I have visited for fieldwork and research. Click a photo to e
 
 <style>
 .fw-group { margin-bottom: 1.2em; }
-.fw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px; }
+.fw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+.fw-n1 { grid-template-columns: minmax(0, 560px); }
+.fw-n2 { grid-template-columns: repeat(2, 1fr); }
 .fw-grid a { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: #eee; }
 .fw-grid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .2s; }
 .fw-grid a:hover img { transform: scale(1.04); }
@@ -31,7 +33,7 @@ Photos from places I have visited for fieldwork and research. Click a photo to e
 
 {% for group in section.groups %}
 <div class="fw-group">
-  <div class="fw-grid">
+  <div class="fw-grid fw-n{{ group.photos.size }}">
   {% for p in group.photos %}
     <a href="{{ base_path }}/images/fieldwork/{{ p.file }}" data-caption="{{ section.place }}: {{ group.caption | escape }}"><img src="{{ base_path }}/images/fieldwork/{{ p.file }}" alt="{{ p.alt | escape }}" loading="lazy"></a>
   {% endfor %}

@@ -1,0 +1,50 @@
+/* ==========================================================================
+   CUSTOM STYLE: calm navy and gold
+   ========================================================================== */
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", serif;
+  letter-spacing: 0.01em;
+}
+
+.page__title,
+.page__content h1 {
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid var(--global-base-color);
+}
+
+.page__content h2 {
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.masthead::after {
+  height: 2px;
+  background: linear-gradient(90deg, var(--global-base-color), transparent 85%);
+}
+
+.masthead__menu-item a {
+  letter-spacing: 0.02em;
+}
+
+.author__name {
+  font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", serif;
+  font-size: 1.35em;
+}
+
+.author__avatar img,
+.page__content img {
+  border-radius: 3px;
+}
+
+a {
+  text-decoration-color: rgba(212, 176, 106, 0.5);
+  text-underline-offset: 3px;
+}
+
+.fw-grid a { border-radius: 3px; }
+.fw-grid img { filter: saturate(1.05); }
+
+.page__content blockquote {
+  border-left: 3px solid var(--global-base-color);
+}
