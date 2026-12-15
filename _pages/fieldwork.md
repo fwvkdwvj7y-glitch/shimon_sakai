@@ -29,3 +29,8 @@ Photos from places I have visited for fieldwork and research.
 <a href="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-1.jpg"><img src="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-1.jpg" alt="Two fighter jets taxiing at Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
 <a href="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-2.jpg"><img src="{{ base_path }}/images/fieldwork/2023-09-kadena-air-base-2.jpg" alt="Two F-35 fighter jets on approach to Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
 <p><em>Photographed at Kadena Air Base, U.S. Air Force in Japan (September 14, 2023)</em></p>
+
+<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-1.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-1.jpg" alt="Four fighter jets in formation over Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
+<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-2.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-2.jpg" alt="A tanker aircraft taking off from Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
+<a href="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-3.jpg"><img src="{{ base_path }}/images/fieldwork/2023-01-kadena-air-base-3.jpg" alt="A fighter jet in flight over Kadena Air Base" style="width:100%; margin-bottom:0.5em;"></a>
+<p><em>Photographed at Kadena Air Base, U.S. Air Force in Japan (January 25, 2023)</em></p>
