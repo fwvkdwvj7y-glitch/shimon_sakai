@@ -1,4 +1,14 @@
 # Photo page data (newest first). Each group = photos sharing one caption.
+- place: Prague, Czech Republic
+  groups:
+  - caption: Visit to the OSCE Prague office (March 4, 2026)
+    photos:
+    - file: 2026-03-osce-prague-1.jpg
+      alt: The OSCE Prague office building with an OSCE banner
+  - caption: A pub in the Bubeneč district of Prague (March 4, 2026)
+    photos:
+    - file: 2026-03-prague-bubenec-pub.jpg
+      alt: A traditional pub with outdoor benches in Bubeneč, Prague
 - place: Vienna, Austria
   groups:
   - caption: Visit to the OSCE headquarters in Vienna (February 25, 2026)
