@@ -14,3 +14,5 @@ I am a Ph.D. student at the Graduate School of Policy Science, Ritsumeikan Unive
 My research focuses on military humanitarian assistance and disaster relief (HA/DR), security cooperation in the Asia-Pacific, and Japan–Mongolia relations. I also use gaming simulation as a research and teaching method, including work on the securitization of migration.
 
 See my [CV](/shimon_sakai/cv/), [publications](/shimon_sakai/publications/), [talks](/shimon_sakai/talks/) and [teaching](/shimon_sakai/teaching/) for details.
+
+If you are interested in Asia-Pacific security or Mongolian diplomacy, please feel free to get in touch.
