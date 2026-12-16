@@ -21,6 +21,12 @@
     photos:
     - file: 2026-02-osce-vienna.jpg
       alt: OSCE flags in front of the Hofburg, Vienna
+- place: Chinggis Khaan International Airport, Ulaanbaatar
+  groups:
+  - caption: An Iran Air cargo aircraft parked at Chinggis Khaan International Airport (December 18, 2025)
+    photos:
+    - file: 2025-12-chinggis-khaan-airport-1.jpg
+      alt: An Iran Air cargo aircraft with its nose open on the apron at night
 - place: Zhukov Monument, Ulaanbaatar
   groups:
   - caption: The Zhukov monument in Ulaanbaatar (December 17, 2025)
@@ -29,6 +35,14 @@
       alt: A decorated New Year tree in the square with the Zhukov monument behind it
     - file: 2025-12-zhukov-monument-2.jpg
       alt: Bust of Marshal Georgy Zhukov on a red granite monument
+- place: Chinggis Khaan Equestrian Statue, Tsonjin Boldog, Mongolia
+  groups:
+  - caption: The Chinggis Khaan Equestrian Statue east of Ulaanbaatar (December 15, 2025)
+    photos:
+    - file: 2025-12-chinggis-khan-statue-1.jpg
+      alt: The giant stainless-steel equestrian statue on its round museum building above a snowy staircase
+    - file: 2025-12-chinggis-khan-statue-2.jpg
+      alt: Close-up of the statue's face and hand gripping a golden whip at sunrise
 - place: Australian National Maritime Museum, Sydney, Australia
   groups:
   - caption: Visit to the Australian National Maritime Museum at Darling Harbour (September 21, 2025)
@@ -179,3 +193,9 @@
       alt: A tanker aircraft taking off from Kadena Air Base
     - file: 2023-01-kadena-air-base-3.jpg
       alt: A fighter jet in flight over Kadena Air Base
+- place: Cape Nosappu, Nemuro, Japan
+  groups:
+  - caption: A monument praying for the return of the Northern Territories at Cape Nosappu (September 21, 2022)
+    photos:
+    - file: 2022-09-cape-nosappu-1.jpg
+      alt: A stone monument inscribed with a prayer for the return of the Northern Territories, surrounded by small stone frogs
