@@ -1,4 +1,6 @@
 ---
+seo_title: "CV - Shimon Sakai (阪井士紋)"
+description: "Curriculum vitae of Shimon Sakai (阪井士紋), Ph.D. student in Policy Science at Ritsumeikan University: education, positions, publications, talks and teaching."
 layout: archive
 title: "CV"
 permalink: /cv/

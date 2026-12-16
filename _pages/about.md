@@ -1,4 +1,6 @@
 ---
+seo_title: "Shimon Sakai (阪井士紋) - Ph.D. Student in Policy Science, Ritsumeikan University"
+description: "Official website of Shimon Sakai (阪井士紋), a Ph.D. student in Policy Science at Ritsumeikan University, Japan. Research on military HA/DR, Asia-Pacific security cooperation and Japan–Mongolia relations."
 permalink: /
 title: "About"
 author_profile: true

@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Shimon Sakai"
 title_separator          : "-"
 name                     : &name "Shimon Sakai"
-description              : &description "Shimon Sakai's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Shimon Sakai (阪井士紋) is a Ph.D. student in Policy Science at Ritsumeikan University, Japan, researching military HA/DR, Asia-Pacific security cooperation and Japan–Mongolia relations."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://fwvkdwvj7y-glitch.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/shimon_sakai" # the subpath of your site, e.g. "/blog"
@@ -140,13 +140,20 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           :  # Social media default site image description
+og_description           : *description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person
+  name                   : "Shimon Sakai"
+  alternate_name         : ["阪井士紋", "Shimon SAKAI", "阪井 士紋"]
+  job_title              : "Ph.D. Student in Policy Science"
+  affiliation            : "Ritsumeikan University"
+  affiliation_url        : "https://www.ritsumei.ac.jp/"
+  knows_about            : ["Humanitarian assistance and disaster relief (HA/DR)", "Asia-Pacific security cooperation", "Japan–Mongolia relations", "Gaming simulation"]
   links: # An array of links to social media profiles
+    - "https://orcid.org/0000-0002-7957-2049"
+    - "https://gyoseki.ritsumei.ac.jp/ritgshp/KgApp/k03/resid/S008327?lang=ja"
 
 
 # Analytics

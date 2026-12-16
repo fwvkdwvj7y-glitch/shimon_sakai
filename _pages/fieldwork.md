@@ -1,4 +1,6 @@
 ---
+seo_title: "Fieldwork Photos - Shimon Sakai (阪井士紋)"
+description: "Fieldwork photos by Shimon Sakai (阪井士紋), Ph.D. student at Ritsumeikan University: research visits to Mongolia, Australia, Okinawa, Vienna, Prague and more."
 layout: single
 title: "From the Field"
 permalink: /fieldwork/
