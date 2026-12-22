@@ -182,8 +182,11 @@ exclude:
   - CHANGELOG
   - Capfile
   - config
+  - AGENTS.md
   - Dockerfile
+  - docker-compose.yaml
   - Gemfile
+  - Gemfile.lock
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
@@ -193,6 +196,13 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - _pages/talkmap.html
   - tmp
   - vendor
 keep_files:
