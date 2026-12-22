@@ -1,0 +1,45 @@
+# Timeline on the home page (newest first).
+# image is optional: a 600px wide file in images/home/, with alt text.
+- date: Jun 2026
+  place: Mongolia
+  kind: Talk
+  text: "“Many Treaties, Little Binding: Bilateral Cooperation and Stability in the Asia-Pacific”"
+  url: /talks/2026-06-18-many-treaties-little-binding
+- date: Mar 2026
+  place: Prague
+  kind: Visit
+  text: "OSCE Prague office"
+  url: /fieldwork/#prague-czech-republic
+- date: Feb 2026
+  place: Vienna
+  kind: Visit
+  text: "OSCE headquarters, Hofburg"
+  url: /fieldwork/#vienna-austria
+  image: vienna.jpg
+  alt: "OSCE flags in front of the Hofburg, Vienna"
+- date: Dec 2025
+  place: Ulaanbaatar
+  kind: Talk
+  text: "“Humanitarianism for National Security: The Case of Mongolia’s Third Neighbor Policy and HA/DR”"
+  url: /talks/2025-12-15-humanitarianism-national-security
+  image: ulaanbaatar.jpg
+  alt: "Tanks and armoured vehicles in the snow at the Mongolian Military Museum"
+- date: Aug–Oct 2025
+  place: Canberra
+  kind: Stay and talk
+  text: "Australian National University. “Mongolia as an Observation Post in Northeast Asia”"
+  url: /talks/2025-10-29-mongolia-observation-post
+  image: canberra.jpg
+  alt: "The courtyard and domed hall of the Australian War Memorial"
+- date: Jun 2025
+  place: Ulaanbaatar – Zamyn‑Üüd – Erenhot
+  kind: Fieldwork and talk
+  text: "Overnight sleeper train to the Chinese border. “How the Military Deals with Climate Change”"
+  url: /fieldwork/#erenhot-inner-mongolia-china
+  image: steppe.jpg
+  alt: "Grassland with a river and a ger seen from the train"
+- date: Sep 2024
+  place: Ulaanbaatar
+  kind: Talk
+  text: "“Japan’s Defence Diplomacy to Mongolia”"
+  url: /talks/2024-09-20-japan-defence-diplomacy-mongolia
