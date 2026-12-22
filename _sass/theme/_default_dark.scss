@@ -3,17 +3,17 @@
     ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #d4b06a;
+$primary-color              : #e9e0c4;
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 
-$background                 : #172033;
+$background                 : #102423;
 $background-light           : mix(#fff, $background, 80%);
 $background-lighter         : mix(#fff, $background, 90%);
-$text                       : #ece8df;
-$link                       : #d4b06a;
+$text                       : #ece7d8;
+$link                       : #f0a595;
 $link-dark                  : mix(#000, $link, 25%);
 $link-light                 : mix(#fff, $link, 25%);
 
@@ -38,19 +38,19 @@ $sidebar-screen-min-width   : 1024px;
 html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #101827;
-    --global-border-color               : #3b4864;
+    --global-footer-bg-color            : #0b1a19;
+    --global-border-color               : #34524e;
     --global-dark-border-color          : #{$background-light};
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #aab2c3;
+    --global-fig-caption-color          : #b3c2be;
     --global-link-color                 : #{$link};
-    --global-link-color-hover           : #ecd3a0;
+    --global-link-color-hover           : #ffd0c5;
     --global-link-color-visited         : #{$link-light};
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$primary-color};
     --global-text-color                 : #{$text};
-    --global-text-color-light           : #c4c9d6;
+    --global-text-color-light           : #b9c8c4;
     --global-thead-color                : #{$background-lighter};
 }
 

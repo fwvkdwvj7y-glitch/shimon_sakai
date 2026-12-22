@@ -1,0 +1,59 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<main class="home__main">
+  <header class="home__hero">
+    <div class="home__intro">
+      <h1 class="home__plate">{{ site.author.name }}</h1>
+      <p class="home__role"><span lang="ja">阪井士紋</span><br>{{ site.author.bio }}, {{ site.author.employer }}</p>
+      <p class="home__lead">{{ page.lead }}</p>
+      <p class="home__actions">
+        <a class="home__button" href="mailto:{{ site.author.email }}">Email</a>
+        <a href="{{ site.author.orcid }}">ORCID</a>
+        <a href="{{ site.author.employer_url }}">University profile</a>
+      </p>
+    </div>
+    <img class="home__carriage" src="{{ base_path }}/images/home/carriage.jpg" width="1600" height="1067" fetchpriority="high" alt="A green Mongolian sleeper carriage with a Zamyn-Üüd to Ulaanbaatar route plate">
+  </header>
+
+  <section class="home__route">
+    <div class="home__about">
+      <h2>Talks and fieldwork</h2>
+      {{ content }}
+    </div>
+    <ol class="route">
+      {% for stop in site.data.route %}
+      <li class="route__stop">
+        <a href="{{ base_path }}{{ stop.url }}">
+          <span class="route__date">{{ stop.date }}</span>
+          <span class="route__text">
+            <span class="route__place">{{ stop.place }}</span>
+            <span><b>{{ stop.kind }}.</b> {{ stop.text }}</span>
+          </span>
+          {% if stop.image %}<img src="{{ base_path }}/images/home/{{ stop.image }}" width="600" height="400" loading="lazy" alt="{{ stop.alt | escape }}">{% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <img class="home__band" src="{{ base_path }}/images/home/train.jpg" width="1600" height="1067" loading="lazy" alt="A green train winding through the hills of Mongolia">
+
+  <section class="home__publications">
+    <h2>Publications</h2>
+    <div class="home__cards">
+      {% for post in site.publications reversed %}
+      <a class="home__card" href="{{ base_path }}{{ post.url }}">
+        <span class="home__year">{{ post.date | date: "%Y" }}</span>
+        <span class="home__title">{{ post.short_title | default: post.title }}</span>
+        <span>{{ post.short_citation | default: post.venue }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <p class="home__contact">{{ page.contact }} <a href="mailto:{{ site.author.email }}">Send an email</a></p>
+</main>
