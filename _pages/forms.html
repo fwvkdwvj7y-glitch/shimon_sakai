@@ -1,0 +1,63 @@
+---
+layout: single
+title: "研究の書式"
+permalink: /forms/
+author_profile: false
+sitemap: false
+description: "Private page"
+---
+
+{% include base_path %}
+{% assign vault = site.static_files | where: "path", "/assets/forms/key.json" | first %}
+
+<div id="forms" class="forms" lang="ja"
+     data-vault="{% if vault %}{{ base_path }}{{ vault.path }}?v={{ vault.modified_time | date: '%s' }}{% endif %}">
+  <noscript><p>このページを使うには、JavaScriptを有効にしてください。</p></noscript>
+  <p class="forms__status" role="status"></p>
+
+  {% unless vault %}
+  <form class="forms__setup" hidden>
+    <p>はじめにパスワードを決めます。候補を入れてあるので、そのまま使うのがおすすめです。</p>
+    <input type="text" name="username" value="research-forms" autocomplete="username" hidden>
+    <label for="forms-new">パスワード(16文字以上)</label>
+    <input id="forms-new" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" minlength="16" required>
+    <p><strong>忘れると誰にも復元できません。</strong>パスワード管理アプリに保存してください。パスワードはこの端末の外へは送られません。</p>
+    <label class="forms__check"><input type="checkbox" required> パスワードを保存しました</label>
+    <button class="btn">鍵ファイルを作る</button>
+  </form>
+  {% endunless %}
+
+  {% if vault %}
+  <form class="forms__login" hidden>
+    <input type="text" name="username" value="research-forms" autocomplete="username" hidden>
+    <label for="forms-password">パスワード</label>
+    <input id="forms-password" type="password" autocomplete="current-password" required>
+    <button class="btn">ログイン</button>
+  </form>
+  {% endif %}
+
+  <div class="forms__open" hidden>
+    <div class="forms__list"></div>
+    <details class="forms__add">
+      <summary>書式を追加する</summary>
+      <form>
+        <label for="forms-category">分類(例: 倫理審査、助成金申請)</label>
+        <input id="forms-category" type="text" list="forms-categories" autocomplete="off">
+        <datalist id="forms-categories"></datalist>
+        <label for="forms-files">ファイル(複数選べます)</label>
+        <input id="forms-files" type="file" multiple required>
+        <button class="btn">暗号化して保存</button>
+      </form>
+      <p>暗号化されたファイル(.form)が端末に保存されます。それをリポジトリの assets/forms/ に入れると、この一覧に載ります。</p>
+    </details>
+    <button type="button" class="btn forms__logout">ログアウト</button>
+  </div>
+
+  <ul class="forms__files" hidden>
+    {% for f in site.static_files %}{% if f.path contains "/assets/forms/" and f.extname == ".form" %}
+    <li>{{ base_path }}{{ f.path }}</li>
+    {% endif %}{% endfor %}
+  </ul>
+</div>
+
+<script type="module" src="{{ base_path }}/assets/js/forms-page.js"></script>

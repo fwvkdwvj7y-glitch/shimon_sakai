@@ -22,3 +22,17 @@ Requirements:
 
 The output is byte-reproducible for a given Pillow/font version and is committed
 to the repo, so the build itself does not need Pillow.
+
+## `add-form.mjs`
+
+Encrypts files for the private forms page (`/forms/`) into `assets/forms/`.
+Everything in this repository is public, so never commit an unencrypted form.
+
+```
+node scripts/add-form.mjs "category" path/to/form.docx
+```
+
+It uses the public half of `assets/forms/key.json`, so the password is not
+needed. `key.json` is created on `/forms/` itself while the file does not exist.
+To remove a form, delete its `.form` file; the encrypted copy stays in the git
+history. Losing the password makes every form unreadable.
