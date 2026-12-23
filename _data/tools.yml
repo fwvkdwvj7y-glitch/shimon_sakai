@@ -5,7 +5,7 @@
   english: "Bunken Desk: an Obsidian plugin for managing, searching and citing research PDFs on a Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、全文検索、引用の点検までを、メモアプリObsidianの中で行えるプラグインです。
   version: 1.1.1
-  file:
+  file: bunken-desk-1.1.1.zip
   requires:
     - Mac
     - Obsidian 1.11.5以上(無料)
