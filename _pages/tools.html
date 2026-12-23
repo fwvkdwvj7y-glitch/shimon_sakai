@@ -76,15 +76,14 @@ author_profile: true
   {% if tool.history %}
   <div class="tool__history" id="{{ tool.id }}-history">
     <h3>更新履歴</h3>
-    {% for release in tool.history %}
-    <h4>{{ release.version }} <time datetime="{{ release.date | date: '%Y-%m-%d' }}">{{ release.date | date: '%Y年%-m月%-d日' }}公開</time></h4>
-    {% if release.note %}<p>{{ release.note }}</p>{% endif %}
-    <ul>
-      {% for change in release.changes %}
-      <li>{{ change }}</li>
-      {% endfor %}
-    </ul>
-    {% endfor %}
+    <table>
+      <thead><tr><th scope="col">版</th><th scope="col">主な変更</th></tr></thead>
+      <tbody>
+        {% for release in tool.history %}
+        <tr><th scope="row">{{ release.version }}</th><td>{{ release.changes }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </div>
   {% endif %}
 </section>

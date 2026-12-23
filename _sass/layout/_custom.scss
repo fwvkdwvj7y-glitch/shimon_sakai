@@ -438,7 +438,8 @@ html[data-theme="dark"] .btn { color: $carriage-dark !important; }
   margin-top: 2.5em;
   scroll-margin-top: 110px;
 
-  h4 { margin: 1.5em 0 0.3em; font-size: 1.125rem; }
-  time { margin-left: 0.5em; font-size: 0.875rem; font-weight: 400; }
-  p { margin: 0 0 0.3em; }
+  table { font-size: 1rem; }
+  th, td { vertical-align: top; }
+  th { white-space: nowrap; }
+  tbody th { border-bottom: 1px solid var(--global-border-color); }
 }
