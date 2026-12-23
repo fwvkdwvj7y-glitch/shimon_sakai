@@ -1,4 +1,5 @@
-/* Encryption for the private forms page (/forms/). Used by the page and by scripts/add-form.mjs.
+/* Encryption for the private forms page (/forms/). Used by the page and by scripts/add-form.mjs;
+ * tools-vault.js shares its helpers.
  *
  * Everything in assets/forms/ is public, so it only ever holds encrypted data:
  *   key.json  RSA-OAEP key pair; the private half is encrypted with the password (PBKDF2 + AES-GCM)
@@ -8,13 +9,13 @@
 const MAGIC = new TextEncoder().encode("FORM1");
 const RSA = { name: "RSA-OAEP", hash: "SHA-256" };
 const RSA_BITS = 3072;
-const ITERATIONS = 1000000;
-const IV_BYTES = 12;
+export const ITERATIONS = 1000000;
+export const IV_BYTES = 12;
 export const MIN_PASSWORD_LENGTH = 16;
 
 const enc = new TextEncoder();
 const dec = new TextDecoder("utf-8", { fatal: true });
-const random = (n) => crypto.getRandomValues(new Uint8Array(n));
+export const random = (n) => crypto.getRandomValues(new Uint8Array(n));
 
 function toBase64(bytes) {
   let s = "";
@@ -23,9 +24,9 @@ function toBase64(bytes) {
 }
 const fromBase64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
-const gcm = (iv, label) => ({ name: "AES-GCM", iv, additionalData: enc.encode(label) });
+export const gcm = (iv, label) => ({ name: "AES-GCM", iv, additionalData: enc.encode(label) });
 
-async function passwordKey(password, salt, iterations, usage) {
+export async function passwordKey(password, salt, iterations, usage) {
   // NFKC so that full-width characters typed with a Japanese IME still match
   const base = await crypto.subtle.importKey("raw", enc.encode(password.normalize("NFKC")), "PBKDF2", false, ["deriveKey"]);
   return crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt, iterations }, base,

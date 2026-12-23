@@ -1,0 +1,48 @@
+# Tools shown on /tools/. `file` is the name of a download added with scripts/add-tool.mjs;
+# without it the page shows no password form.
+- id: bunken-desk
+  name: 文献デスク
+  english: "Bunken Desk: an Obsidian plugin for managing, searching and citing research PDFs on a Mac. The interface is in Japanese."
+  summary: 論文のPDFの登録、全文検索、引用の点検までを、メモアプリObsidianの中で行えるプラグインです。
+  version: 1.1.1
+  file:
+  requires:
+    - Mac
+    - Obsidian 1.11.5以上(無料)
+  highlights:
+    - title: PDFをまとめて登録
+      text: PDFやフォルダをドラッグすると、1件ごとに文献ノートができます。PDFにDOIがあれば、著者や年などの書誌を自動で取得します。元のPDFはそのまま残ります。
+      image: bunken-desk-register.png
+      alt: PDFを登録する画面。3件のPDFを選んだところ
+    - title: 論文の中の言葉を探す
+      text: 登録したPDFの本文を横断して検索し、その言葉があるページを前後の文と一緒に表示します。
+      image: bunken-desk-search.png
+      alt: 全文検索の画面。2件の文献から、言葉のあるページが並んでいる
+    - title: キーワードで絞り込む
+      text: 文献に付けたキーワードを検索欄へドラッグして絞り込みます。複数を組み合わせることもできます。
+      image: bunken-desk-keywords.png
+      alt: 2つのキーワードで文献の一覧を絞り込んだ画面
+    - title: 引用と読書状況を1か所で
+      text: 文献を選ぶと、APA第7版の引用、読書状況、引用カードなどが横に並びます。文献リスト用と本文中用の引用を使い分けられます。
+      image: bunken-desk-library.png
+      alt: 文献の一覧と、選んだ文献の詳細を並べた画面
+  features:
+    - { name: プロジェクト, text: プロジェクトごとの文献と読書状況 }
+    - { name: 投稿, text: 投稿と発表の予定、論文のネタ、期限のお知らせ }
+    - { name: 文献, text: 文献の一覧、書誌の補完、論文を探す }
+    - { name: 全文検索, text: PDFの本文とハイライトの検索 }
+    - { name: 引用カード, text: 引用する文章のカード }
+    - { name: 読書メモ, text: 読んだ時のメモと、文献との結び付け }
+    - { name: 引用, text: 原稿の引用の点検、参考文献リスト }
+    - { name: 引用関係, text: 文献どうしの引用関係の図 }
+    - { name: キーワード・用語, text: キーワードの整理と、対訳表 }
+    - { name: 年表, text: 出来事の年表 }
+    - { name: 新着, text: 登録した語の新しい論文 }
+    - { name: 未登録PDF, text: まだ文献に登録していないPDF }
+    - { name: PDFの分類, text: PDFを分類する案と、移動 }
+    - { name: 重複, text: 重複している文献の整理 }
+  notes:
+    - title: AIは使わなくてもかまいません
+      text: ClaudeかChatGPTのAPIキーを設定すると、手元のPDFへの質問やキーワードの作成ができます。料金は使った分だけ各社から請求され、PDFの文章の一部が選んだ会社へ送られます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
+    - title: 個人が作ったプラグインです
+      text: Obsidianの公式の審査は受けておらず、自動更新もありません。大事なノートがある場合は、先に保管庫を複製してください。

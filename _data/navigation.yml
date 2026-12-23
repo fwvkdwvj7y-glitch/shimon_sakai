@@ -19,6 +19,9 @@ main:
     
   - title: "From the Field"
     url: /fieldwork/
+
+  - title: "Tools"
+    url: /tools/
         
     
   - title: "CV"

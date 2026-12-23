@@ -1,0 +1,72 @@
+---
+seo_title: "Research Tools - Shimon Sakai (阪井士紋)"
+description: "Research tools made by Shimon Sakai (阪井士紋), including 文献デスク (Bunken Desk), an Obsidian plugin for managing, searching and citing research PDFs."
+layout: single
+title: "Tools"
+permalink: /tools/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>Research tools I have made. To download one, please email me for the password.</p>
+
+{% for tool in site.data.tools %}
+{% capture subject %}{{ tool.name }} パスワード希望{% endcapture %}
+{% capture body %}{{ tool.name }}のダウンロード用パスワードを希望します。
+
+お名前:
+ご所属:
+利用目的:
+{% endcapture %}
+<section class="tool" lang="ja">
+  <h2 id="{{ tool.id }}">{{ tool.name }}</h2>
+  <p class="tool__summary">{{ tool.summary }}</p>
+  <p class="tool__english" lang="en">{{ tool.english }}</p>
+  <p class="tool__facts">バージョン {{ tool.version }} / 必要なもの: {{ tool.requires | join: "、" }} / <a href="#{{ tool.id }}-download">ダウンロード</a></p>
+
+  {% for item in tool.highlights %}
+  <div class="tool__highlight">
+    <a href="{{ base_path }}/images/tools/{{ item.image }}"><img src="{{ base_path }}/images/tools/{{ item.image }}" alt="{{ item.alt | escape }}" loading="lazy"></a>
+    <div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+  {% endfor %}
+  <p class="tool__caption">画面は見本です。表示されている論文は架空のものです。画像を押すと拡大します。</p>
+
+  <h3>機能の一覧</h3>
+  <p>機能はタブに分かれていて、使わないものは隠せます。</p>
+  <dl class="tool__features">
+    {% for feature in tool.features %}
+    <div><dt>{{ feature.name }}</dt><dd>{{ feature.text }}</dd></div>
+    {% endfor %}
+  </dl>
+
+  <h3>使う前に</h3>
+  {% for note in tool.notes %}
+  <p><strong>{{ note.title }}。</strong>{{ note.text }}</p>
+  {% endfor %}
+
+  <div class="tool__get" id="{{ tool.id }}-download">
+    <h3>ダウンロード</h3>
+    <p>お名前、ご所属、利用目的を書いてメールをお送りください。折り返しパスワードをお知らせします。</p>
+    <p><a class="btn" href="mailto:{{ site.author.email }}?subject={{ subject | url_encode | replace: '+', '%20' }}&amp;body={{ body | url_encode | replace: '+', '%20' | replace: '%0A', '%0D%0A' }}">メールでパスワードを申し込む</a></p>
+    <p class="tool__caption">メールソフトが開かない場合の宛先: {{ site.author.email }}</p>
+    {% if tool.file %}
+    <form class="tool__download" data-file="{{ base_path }}/assets/tools/{{ tool.file | url_encode | replace: '+', '%20' }}.enc?v={{ site.time | date: '%s' }}" data-name="{{ tool.file | escape }}">
+      <label for="{{ tool.id }}-password">届いたパスワード</label>
+      <div>
+        <input id="{{ tool.id }}-password" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+        <button class="btn">ダウンロード</button>
+      </div>
+      <p role="status"></p>
+      <noscript><p>ダウンロードには、JavaScriptを有効にしてください。</p></noscript>
+    </form>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+
+<script type="module" src="{{ base_path }}/assets/js/tools-page.js"></script>
