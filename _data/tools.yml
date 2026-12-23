@@ -1,11 +1,15 @@
 # Tools shown on /tools/. `file` is the name of a download added with scripts/add-tool.mjs;
-# without it the page shows no password form.
+# without it the page shows no password form. `guide.file` is a web page under tools/.
 - id: bunken-desk
   name: 文献デスク
   english: "Bunken Desk: an Obsidian plugin for managing, searching and citing research PDFs on a Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、全文検索、引用の点検までを、メモアプリObsidianの中で行えるプラグインです。
   version: 1.1.1
   file: bunken-desk-1.1.1.zip
+  guide:
+    file: bunken-desk/guide.html
+    title: はじめてのガイド
+    note: Obsidianを入れるところから、PDFの登録、主な機能の使い方までを画像付きで案内します。新しい版(文机_S 1.3.0)のガイドのため、1.1.1とは名前や画面が違う所があります。
   requires:
     - Mac
     - Obsidian 1.11.5以上(無料)
