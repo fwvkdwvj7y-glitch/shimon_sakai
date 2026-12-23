@@ -91,6 +91,9 @@ async function loadForms(privateKey) {
 
 if (!window.crypto || !crypto.subtle) {
   say("このブラウザでは使えません。https:// のアドレスで開いてください。");
+} else if (window.top !== window) {
+  // Another site could show this page in a frame to trick someone into typing the password
+  say("このページは、ほかのサイトの中では使えません。直接開いてください。");
 } else if (setup) {
   setup.hidden = false;
   $("#forms-new").value = suggestPassword();
@@ -102,7 +105,7 @@ if (!window.crypto || !crypto.subtle) {
   });
 } else {
   let vault;
-  let timer;
+  let lockAt = Infinity;
   login.hidden = false;
 
   onSubmit(login, "読み込めませんでした。時間をおいてもう一度試してください。", async () => {
@@ -121,9 +124,15 @@ if (!window.crypto || !crypto.subtle) {
     await loadForms(privateKey);
     login.hidden = true;
     open.hidden = false;
-    // Reloading drops the key and every decrypted name from memory
-    timer = setTimeout(() => location.reload(), LOCK_AFTER_MS);
+    lockAt = Date.now() + LOCK_AFTER_MS;
   });
+
+  // Reloading drops the key and every decrypted name from memory. The clock is checked, rather than
+  // one long timer set, because timers stop while the computer sleeps or the page is in the back cache.
+  const lockIfDue = () => { if (Date.now() >= lockAt) location.reload(); };
+  setInterval(lockIfDue, 10000);
+  document.addEventListener("visibilitychange", lockIfDue);
+  window.addEventListener("pageshow", lockIfDue);
 
   onSubmit($(".forms__add form"), "暗号化できませんでした。", async () => {
     const files = [...$("#forms-files").files];
@@ -139,8 +148,5 @@ if (!window.crypto || !crypto.subtle) {
     $(".forms__add form").reset();
   });
 
-  $(".forms__logout").addEventListener("click", () => {
-    clearTimeout(timer);
-    location.reload();
-  });
+  $(".forms__logout").addEventListener("click", () => location.reload());
 }
