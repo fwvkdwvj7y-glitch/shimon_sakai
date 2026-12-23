@@ -329,3 +329,51 @@ html[data-theme="dark"] .route__stop { --line: #5f9a92; }
   padding: 40px $gutter 44px;
   font-size: 1.125rem;
 }
+
+/* Private forms page */
+.forms {
+  max-width: 640px;
+
+  [hidden] { display: none; }
+  form { margin: 1em 0; padding: 0; border: 0; background: none; box-shadow: none; }
+  label { display: block; margin: 1em 0 0.3em; }
+  input:not([type="checkbox"]) { width: 100%; font-size: 1rem; }
+  .forms__check { display: flex; align-items: center; gap: 0.5em; }
+  .forms__check input { flex: none; width: auto; margin: 0; }
+  form .btn { margin-top: 1em; }
+  summary { cursor: pointer; }
+}
+
+.forms__status:empty { display: none; }
+
+.forms__list {
+  margin-bottom: 2em;
+
+  ul { margin: 0; padding: 0; list-style: none; }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 16px;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--global-link-color);
+    font: inherit;
+    text-align: left;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+
+  span { font-size: 0.8125rem; }
+}
+
+.forms__logout { margin-top: 2em; }
