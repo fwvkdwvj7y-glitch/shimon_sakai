@@ -4,8 +4,8 @@
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、マーカー、全文検索、参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。以前の名前は「文献デスク」です。
-  version: 1.4.0
-  file: FUZUKUE_S-1.4.0.zip
+  version: 1.5.0
+  file: FUZUKUE_S-1.5.0.zip
   guide:
     file: bunken-desk/guide.html
     title: はじめてのガイド
@@ -42,6 +42,10 @@
       text: 論文のネタと投稿先を書いておくと、締切までの日数が出ます。投稿の予定日から、いつまでに何をするかを逆算できます。
       image: bunken-desk-submissions.png
       alt: 投稿の画面。ネタと投稿先、締切までの日数が並んでいる
+    - title: 手元のPDFにAIで質問する
+      text: 登録したPDFについて、AIに質問したり、キーワードを作らせたりできます。APIキーがなくても、ClaudeやChatGPTのアプリと1つのファイルをやり取りして使えます。
+      image: bunken-desk-ai-app.png
+      alt: AIのアプリに頼む時の画面。送る文をコピーするボタンと手順が並んでいる
   features:
     - { name: プロジェクト, text: プロジェクトごとの文献と読書状況 }
     - { name: 投稿, text: 投稿と発表の予定、論文のネタ、期限のお知らせ }
@@ -61,6 +65,35 @@
     - title: 複数のパソコンで使う場合は、OneDriveを推奨します
       text: 保管庫とPDFのフォルダをOneDriveに置くと、WindowsでもMacでも、同じ文献、マーカー、ノートを使えます。手順は、はじめてのガイドの8章にあります。
     - title: AIは使わなくてもかまいません
-      text: ClaudeかChatGPTのAPIキーを設定すると、手元のPDFへの質問やキーワードの作成ができます。料金は使った分だけ各社から請求され、PDFの文章の一部が選んだ会社へ送られます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
+      text: 使う場合は、PDFの文章の一部がAIの会社へ渡ります。公開前の原稿や、個人情報を含む資料には使わないでください。アプリとやり取りする方法ではAPIの料金はかからず、アプリのプランで使える量の上限を使います。APIキーで直接送る方法では、使った分だけ各社から請求されます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
     - title: 個人が作ったプラグインです
       text: Obsidianの公式の審査は受けておらず、自動更新もありません。新しい版は、受け取ったzipを設定の「ソフトの更新」で選ぶと入ります。大事なノートがある場合は、先に保管庫を複製してください。
+  # Newest first. `date` is the day the version was published on this site.
+  history:
+    - version: 1.5.0
+      date: 2026-12-23
+      changes:
+        - APIキーがなくても、AIの機能を使えるようにしました。設定の「AIの使い方」で「ClaudeやChatGPTのアプリとやり取りする」を選ぶと、1つのファイルでアプリに質問を渡し、答えを受け取れます。APIキーを使う方法も、今までどおり使えます。
+    - version: 1.4.0
+      date: 2026-12-23
+      changes:
+        - 「書誌情報の自動検査」を加えました。登録した著者、年、巻、号などを公開のデータベースとPDFに照らし合わせ、違う項目を一覧にします。
+        - 配布するzipの名前を「FUZUKUE_S-(版の番号).zip」に変えました。前の版の「ソフトの更新」から、そのまま選べます。
+    - version: 1.3.0
+      date: 2026-12-23
+      note: 1.1.1からの変更をまとめています。
+      changes:
+        - 名前を「文献デスク」から「文机_S」に変えました。
+        - Windowsでも使えるようにしました。OneDriveを使うと、WindowsとMacで同じ文献とPDFを使えます。
+        - PDFにマーカーとコメントを付けられる「内蔵ビューアー」を加えました。
+        - zipを選ぶだけで新しい版に替えられる「ソフトの更新」を加えました。1.1.1以前からは、手で入れ替えてください。
+        - OneDriveの同期でできたノートの写しを、「重複」タブで見つけて統合できるようにしました。
+        - 「文献」タブの中の名前を、「登録済み文献の一覧」「書誌情報の自動補完」「新しい文献に出会う」に変えました。
+    - version: 1.1.1
+      date: 2026-12-23
+      note: このサイトで最初に公開した版です。1.0.0からの変更をまとめています。
+      changes:
+        - AIに、ClaudeのほかChatGPTのAPIも選べるようにしました。
+        - 使わないタブを隠せる「使うタブ」の設定を加えました。
+        - キーワードを検索の欄へドラッグして絞り込めるようにしました。
+        - 一次資料の分類名を見直しました。

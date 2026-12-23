@@ -23,7 +23,7 @@ author_profile: true
   <h2 id="{{ tool.id }}">{{ tool.name }}</h2>
   <p class="tool__summary">{{ tool.summary }}</p>
   <p class="tool__english" lang="en">{{ tool.english }}</p>
-  <p class="tool__facts">バージョン {{ tool.version }} / 必要なもの: {{ tool.requires | join: "、" }}{% if tool.guide %} / <a href="{{ base_path }}/tools/{{ tool.guide.file }}">{{ tool.guide.title }}</a>{% endif %} / <a href="#{{ tool.id }}-download">ダウンロード</a></p>
+  <p class="tool__facts">バージョン {{ tool.version }} / 必要なもの: {{ tool.requires | join: "、" }}{% if tool.guide %} / <a href="{{ base_path }}/tools/{{ tool.guide.file }}">{{ tool.guide.title }}</a>{% endif %}{% if tool.history %} / <a href="#{{ tool.id }}-history">更新履歴</a>{% endif %} / <a href="#{{ tool.id }}-download">ダウンロード</a></p>
 
   {% for item in tool.highlights %}
   <div class="tool__highlight">
@@ -72,6 +72,21 @@ author_profile: true
     </form>
     {% endif %}
   </div>
+
+  {% if tool.history %}
+  <div class="tool__history" id="{{ tool.id }}-history">
+    <h3>更新履歴</h3>
+    {% for release in tool.history %}
+    <h4>{{ release.version }} <time datetime="{{ release.date | date: '%Y-%m-%d' }}">{{ release.date | date: '%Y年%-m月%-d日' }}公開</time></h4>
+    {% if release.note %}<p>{{ release.note }}</p>{% endif %}
+    <ul>
+      {% for change in release.changes %}
+      <li>{{ change }}</li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+  </div>
+  {% endif %}
 </section>
 {% endfor %}
 
