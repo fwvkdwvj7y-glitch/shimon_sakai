@@ -377,3 +377,59 @@ html[data-theme="dark"] .route__stop { --line: #5f9a92; }
 }
 
 .forms__logout { margin-top: 2em; }
+
+/* The dark theme's buttons are cream, so white text is unreadable on them */
+html[data-theme="dark"] .btn { color: $carriage-dark !important; }
+
+/* Tools page */
+.tool {
+  h3 { margin: 0 0 0.4em; font-size: 1.25rem; }
+  dl, dt, dd { margin: 0; }
+}
+
+.tool__summary { font-size: 1.125rem; }
+.tool__english, .tool__facts { font-size: 0.9375rem; }
+.tool__caption { font-size: 0.8125rem; }
+
+.tool__highlight {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 12px 28px;
+  align-items: center;
+  margin: 2em 0;
+
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--global-border-color); }
+  p { margin: 0; }
+}
+
+.tool__features {
+  columns: 2 280px;
+  column-gap: 28px;
+  margin-bottom: 2em !important;
+
+  div { padding: 0.5em 0; border-bottom: 1px solid var(--global-border-color); break-inside: avoid; }
+  dt { font-weight: 600; }
+  dd { font-size: 0.9375rem; }
+}
+
+.tool__get {
+  margin-top: 2em;
+  padding: 24px clamp(18px, 4vw, 32px);
+  border: 1px solid var(--global-border-color);
+  border-top: 3px solid var(--global-base-color);
+  scroll-margin-top: 110px;
+}
+
+.tool__download {
+  margin: 1.5em 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+
+  div { display: flex; flex-wrap: wrap; gap: 12px; }
+  input { flex: 1 1 240px; width: auto; margin: 0; font-size: 1rem; }
+  .btn { flex: none; margin: 0; }
+  [role="status"] { margin: 0.8em 0 0; }
+  [role="status"]:empty { display: none; }
+}

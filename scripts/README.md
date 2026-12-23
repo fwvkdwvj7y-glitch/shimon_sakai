@@ -36,3 +36,18 @@ It uses the public half of `assets/forms/key.json`, so the password is not
 needed. `key.json` is created on `/forms/` itself while the file does not exist.
 To remove a form, delete its `.form` file; the encrypted copy stays in the git
 history. Losing the password makes every form unreadable.
+
+## `add-tool.mjs`
+
+Encrypts a download for the Tools page (`/tools/`) into `assets/tools/`.
+Everything in this repository is public, so never commit the unencrypted file
+or its password.
+
+```
+node scripts/add-tool.mjs path/to/tool-1.0.zip
+```
+
+It makes a new password, prints it once, and stores it nowhere. Then set `file:`
+of that tool in `_data/tools.yml` to the original file name (`tool-1.0.zip`).
+Running it again makes a new password for the current file; copies encrypted
+with an old password stay in the git history.
