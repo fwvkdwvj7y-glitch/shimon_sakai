@@ -2,10 +2,10 @@
 # without it the page shows no password form. `guide.file` is a web page under tools/.
 - id: bunken-desk
   name: 文机_S
-  english: "An Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac. The interface is in Japanese."
+  english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、マーカー、全文検索、参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。以前の名前は「文献デスク」です。
-  version: 1.3.0
-  file: bunken-desk-1.3.0.zip
+  version: 1.4.0
+  file: FUZUKUE_S-1.4.0.zip
   guide:
     file: bunken-desk/guide.html
     title: はじめてのガイド
@@ -34,6 +34,10 @@
       text: APAやChicagoなどの書き方を選ぶと、論文ごとの参考文献リストができ、そのままWordに貼れます。
       image: bunken-desk-references.png
       alt: 引用スタイルの設定と、できあがった参考文献リスト
+    - title: 著者や年の誤りを見つける
+      text: 登録した著者、年、巻、号などを、公開のデータベースと手元のPDFに照らし合わせ、違う項目を一覧にします。直すのは、選んだ項目だけです。
+      image: bunken-desk-check.png
+      alt: 書誌情報の自動検査の画面。今の値と、調べた先の値が並んでいる
     - title: 投稿の締切を管理する
       text: 論文のネタと投稿先を書いておくと、締切までの日数が出ます。投稿の予定日から、いつまでに何をするかを逆算できます。
       image: bunken-desk-submissions.png
@@ -41,7 +45,7 @@
   features:
     - { name: プロジェクト, text: プロジェクトごとの文献と読書状況 }
     - { name: 投稿, text: 投稿と発表の予定、論文のネタ、期限のお知らせ }
-    - { name: 文献, text: 登録済み文献の一覧、書誌情報の自動補完、新しい文献に出会う }
+    - { name: 文献, text: 登録済み文献の一覧、書誌情報の自動補完と自動検査、新しい文献に出会う }
     - { name: 全文検索, text: PDFの本文とハイライトの検索 }
     - { name: 引用カード, text: 引用する文章のカード }
     - { name: 読書メモ, text: 読んだ時のメモと、文献との結び付け }
@@ -54,8 +58,8 @@
     - { name: PDFの分類, text: PDFを分類する案と、移動 }
     - { name: 重複, text: 重複している文献の整理 }
   notes:
-    - title: WindowsとMacの両方で使えます
-      text: 保管庫とPDFのフォルダをOneDriveに置くと、2台で同じ文献、マーカー、ノートを使えます。手順は、はじめてのガイドの8章にあります。
+    - title: 複数のパソコンで使う場合は、OneDriveを推奨します
+      text: 保管庫とPDFのフォルダをOneDriveに置くと、WindowsでもMacでも、同じ文献、マーカー、ノートを使えます。手順は、はじめてのガイドの8章にあります。
     - title: AIは使わなくてもかまいません
       text: ClaudeかChatGPTのAPIキーを設定すると、手元のPDFへの質問やキーワードの作成ができます。料金は使った分だけ各社から請求され、PDFの文章の一部が選んだ会社へ送られます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
     - title: 個人が作ったプラグインです
