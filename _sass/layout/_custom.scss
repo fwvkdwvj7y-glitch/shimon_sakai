@@ -379,7 +379,7 @@ html[data-theme="dark"] .route__stop { --line: #5f9a92; }
 .forms__logout { margin-top: 2em; }
 
 /* The dark theme's buttons are cream, so white text is unreadable on them */
-html[data-theme="dark"] .btn { color: $carriage-dark; }
+html[data-theme="dark"] .btn { color: $carriage-dark !important; }
 
 /* Tools page */
 .tool {
