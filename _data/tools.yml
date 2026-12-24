@@ -1,11 +1,13 @@
 # Tools shown on /tools/. `file` is the name of a download added with scripts/add-tool.mjs;
 # without it the page shows no password form. `guide.file` is a web page under tools/.
+# `form` is the Google Form where visitors ask for the download password.
 - id: bunken-desk
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、マーカー、全文検索、参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。以前の名前は「文献デスク」です。
   version: 1.7.0
   file: FUZUKUE_S-1.7.0.zip
+  form: https://forms.gle/2aZZ5f7nv6TxxBdVA
   guide:
     file: bunken-desk/guide.html
     title: はじめてのガイド
