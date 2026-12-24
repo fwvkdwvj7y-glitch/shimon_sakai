@@ -4,8 +4,8 @@
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac. The interface is in Japanese."
   summary: 論文のPDFの登録、マーカー、全文検索、参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。以前の名前は「文献デスク」です。
-  version: 1.5.0
-  file: FUZUKUE_S-1.5.0.zip
+  version: 1.7.0
+  file: FUZUKUE_S-1.7.0.zip
   guide:
     file: bunken-desk/guide.html
     title: はじめてのガイド
@@ -22,6 +22,14 @@
       text: 内蔵ビューアーで文をなぞると、5色のマーカーやコメントを付けられます。PDFに保存されるので、Acrobatなどでも見られます。
       image: bunken-desk-viewer.png
       alt: 内蔵ビューアー。左にマーカーを付けたPDF、右にマーカーとコメントの一覧
+    - title: 引用したい文をカードに残す
+      text: 引用文、出典、頁を1枚のカードにまとめます。文献ごと、キーワードごとに読み返せて、出典を付けて原稿へコピーできます。
+      image: bunken-desk-cards.png
+      alt: 引用カードの画面。文献ごとにまとまったカードに、引用文、頁、キーワードが出ている
+    - title: 表紙を見ながら探す
+      text: 文献の一覧に、本とジャーナルの表紙が出ます。PDFがまだない文献は印で分かり、後からPDFを付けられます。
+      image: bunken-desk-covers.png
+      alt: 文献の一覧。題名の横に表紙が並んでいる
     - title: 論文の中の言葉を探す
       text: 登録したPDFの本文を横断して検索し、その言葉があるページを前後の文と一緒に表示します。
       image: bunken-desk-search.png
@@ -66,10 +74,16 @@
       text: 保管庫とPDFのフォルダをOneDriveに置くと、WindowsでもMacでも、同じ文献、マーカー、ノートを使えます。手順は、はじめてのガイドの8章にあります。
     - title: AIは使わなくてもかまいません
       text: 使う場合は、PDFの文章の一部がAIの会社へ渡ります。公開前の原稿や、個人情報を含む資料には使わないでください。アプリとやり取りする方法ではAPIの料金はかからず、アプリのプランで使える量の上限を使います。APIキーで直接送る方法では、使った分だけ各社から請求されます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
+    - title: 表紙は、インターネットから自動で探します
+      text: 誌名、ISBN、題名、著者の姓を、表紙を公開しているサイトへ送ります。見つからないものもあります。要らない時は、「文献」タブの「表紙」で「出さない」を選んでください。
     - title: 個人が作ったプラグインです
       text: Obsidianの公式の審査は受けておらず、自動更新もありません。新しい版は、受け取ったzipを設定の「ソフトの更新」で選ぶと入ります。大事なノートがある場合は、先に保管庫を複製してください。
   # Newest first, in the wording the author gave.
   history:
+    - version: 1.7.0
+      changes: 文献の一覧に、本とジャーナルの表紙を出すようにした。引用カードを文献ごと、キーワードごとにまとめ、カードにキーワードを3つまで付けられるようにした。PDFのない文献に、1件ずつPDFを付けられるようにした。引用カードのキーワードを、AIなしでも、AIでも作れるようにした
+    - version: 1.6.0
+      changes: 省庁や国際機関などの公的機関が作成した文献を、原則として一次資料として扱うようにした。登録済みの文献から候補を探し、まとめて直せる
     - version: 1.5.0
       changes: APIキーなしで、ClaudeやChatGPTのアプリとやり取りしてAIの機能を使えるようにした。マニュアルに更新履歴を加えた
     - version: 1.4.0
