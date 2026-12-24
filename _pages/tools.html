@@ -16,7 +16,7 @@ author_profile: true
   <h2 id="{{ tool.id }}">{{ tool.name }}</h2>
   <p class="tool__summary">{{ tool.summary }}</p>
   <p class="tool__english" lang="en">{{ tool.english }}</p>
-  <p class="tool__facts">バージョン {{ tool.version }} / 必要なもの: {{ tool.requires | join: "、" }}{% if tool.guide %} / <a href="{{ base_path }}/tools/{{ tool.guide.file }}">{{ tool.guide.title }}</a>{% endif %}{% if tool.history %} / <a href="#{{ tool.id }}-history">更新履歴</a>{% endif %} / <a href="#{{ tool.id }}-download">ダウンロード</a></p>
+  <p class="tool__facts">バージョン {{ tool.version }} / 必要なもの: {{ tool.requires | join: "、" }}{% if tool.guides %} / <a href="#{{ tool.id }}-guides">はじめてのガイド</a>{% endif %}{% if tool.history %} / <a href="#{{ tool.id }}-history">更新履歴</a>{% endif %} / <a href="#{{ tool.id }}-download">ダウンロード</a></p>
 
   {% for item in tool.highlights %}
   <div class="tool__highlight">
@@ -37,10 +37,14 @@ author_profile: true
     {% endfor %}
   </dl>
 
-  {% if tool.guide %}
-  <h3>使い方</h3>
-  <p><a href="{{ base_path }}/tools/{{ tool.guide.file }}">{{ tool.guide.title }}を開く</a></p>
-  <p>{{ tool.guide.note }}</p>
+  {% if tool.guides %}
+  <h3 id="{{ tool.id }}-guides">使い方</h3>
+  <p>{{ tool.guide_note }}</p>
+  <ul>
+    {% for guide in tool.guides %}
+    <li><a href="{{ base_path }}/tools/{{ guide.file }}">{{ guide.title }}</a></li>
+    {% endfor %}
+  </ul>
   {% endif %}
 
   <h3>使う前に</h3>
