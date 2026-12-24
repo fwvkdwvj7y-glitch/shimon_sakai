@@ -5,8 +5,8 @@
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac, with a reduced set of features on iPhone and iPad. The interface is in Japanese."
   summary: 論文のPDFの登録から参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。
-  version: 1.10.0
-  file: FUZUKUE_S-1.10.0.zip
+  version: 1.11.0
+  file: FUZUKUE_S-1.11.0.zip
   form: https://forms.gle/2aZZ5f7nv6TxxBdVA
   guides:
     - file: bunken-desk/guide-mac.html
@@ -47,7 +47,7 @@
   features:
     - { name: プロジェクト, text: 論文ごとの文献と読書状況 }
     - { name: 投稿, text: 投稿の予定と締切 }
-    - { name: 文献, text: 一覧、書誌の補完と検査 }
+    - { name: 文献, text: 一覧、書誌の補完と検査、削除 }
     - { name: 全文検索, text: PDFの本文の検索 }
     - { name: 引用カード, text: 引用文のカードと構成表 }
     - { name: 読書メモ, text: 文献と結び付くメモ }
@@ -73,6 +73,8 @@
       text: 個人が作ったプラグインで、Obsidianの公式の審査は受けていません。大事なノートは、先に複製してください。
   # Newest first, in the wording the author gave.
   history:
+    - version: 1.11.0
+      changes: 文献の一覧で、PDFあり、PDFなし、紙媒体を3種類の絵で見分けられるようにした。一覧で選んだ文献ノートを削除し、後から元に戻せるようにした
     - version: 1.10.0
       changes: 同じ文献のノートが2件以上ある時に、付いているPDFを全部残したまま、1つのノートにまとめられるようにした。それぞれのPDFに「出版社版」「著者稿」などの名前を付けられ、引用カードと読書メモには、どのPDFの頁かが残る
     - version: 1.9.0
