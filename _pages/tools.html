@@ -9,16 +9,9 @@ author_profile: true
 
 {% include base_path %}
 
-<p>Research tools I have made. To download one, please email me for the password.</p>
+<p>Research tools I have made. To download one, please request the password with the application form.</p>
 
 {% for tool in site.data.tools %}
-{% capture subject %}{{ tool.name }} パスワード希望{% endcapture %}
-{% capture body %}{{ tool.name }}のダウンロード用パスワードを希望します。
-
-お名前:
-ご所属:
-利用目的:
-{% endcapture %}
 <section class="tool" lang="ja">
   <h2 id="{{ tool.id }}">{{ tool.name }}</h2>
   <p class="tool__summary">{{ tool.summary }}</p>
@@ -57,9 +50,9 @@ author_profile: true
 
   <div class="tool__get" id="{{ tool.id }}-download">
     <h3>ダウンロード</h3>
-    <p>お名前、ご所属、利用目的を書いてメールをお送りください。折り返しパスワードをお知らせします。</p>
-    <p><a class="btn" href="mailto:{{ site.author.email }}?subject={{ subject | url_encode | replace: '+', '%20' }}&amp;body={{ body | url_encode | replace: '+', '%20' | replace: '%0A', '%0D%0A' }}">メールでパスワードを申し込む</a></p>
-    <p class="tool__caption">メールソフトが開かない場合の宛先: {{ site.author.email }}</p>
+    <p>申請フォームに、お名前、ご所属、メールアドレス、利用目的をご記入ください。内容を確認のうえ、パスワードをメールでお知らせします。</p>
+    <p><a class="btn" href="{{ tool.form }}" target="_blank" rel="noopener">申請フォームを開く</a></p>
+    <p class="tool__caption">Googleフォームが新しいタブで開きます。</p>
     {% if tool.file %}
     <form class="tool__download" data-file="{{ base_path }}/assets/tools/{{ tool.file | url_encode | replace: '+', '%20' }}.enc?v={{ site.time | date: '%s' }}" data-name="{{ tool.file | escape }}">
       <label for="{{ tool.id }}-password">届いたパスワード</label>
