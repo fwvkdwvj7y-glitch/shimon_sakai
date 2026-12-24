@@ -4,7 +4,7 @@
 - id: bunken-desk
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac, with a reduced set of features on iPhone and iPad. The interface is in Japanese."
-  summary: 論文のPDFの登録、マーカー、全文検索、参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。以前の名前は「文献デスク」です。
+  summary: 論文のPDFの登録から参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。
   version: 1.10.0
   file: FUZUKUE_S-1.10.0.zip
   form: https://forms.gle/2aZZ5f7nv6TxxBdVA
@@ -15,98 +15,62 @@
       title: MacとiPhone・iPad、または2台以上のMacで使う(Windowsは使わない)
     - file: bunken-desk/guide.html
       title: Windowsを使う(Macとの併用も、Windowsだけの場合も)
-  guide_note: はじめてのガイドは、使う機器に合わせて3種類あります。自分に合うものを1つだけ読んでください。Obsidianを入れるところから、PDFの登録、主な機能の使い方までを画像付きで案内します。さらに詳しいマニュアルは、ダウンロードしたzipに入っています。
+  guide_note: 使う機器に合うガイドを1つ選んでください。導入から主な機能の使い方までを、画像付きで案内します。
   requires:
     - Windows 10・11またはMac
     - Obsidian 1.11.5以上(無料)
   highlights:
     - title: PDFをまとめて登録
-      text: PDFやフォルダをドラッグすると、1件ごとに文献ノートができます。PDFにDOIがあれば、著者や年などの書誌を自動で取得します。元のPDFはそのまま残ります。
+      text: PDFをドラッグすると、書誌の入った文献ノートができます。
       image: bunken-desk-register.png
       alt: PDFを登録する画面。3件のPDFを選んだところ
-    - title: 本の写真から登録
-      text: 裏表紙のバーコードを撮った写真を選ぶと、書誌を調べて文献ノートを作ります。紙で持っている文献には「紙媒体」の印を付けられます。
-      image: bunken-desk-photo.png
-      alt: 写真から本を登録する画面。バーコードの写真から見つけた本の書誌が出ている
-    - title: ウェブページを写しと一緒に残す
-      text: 省庁の発表やニュースなどのページを文献として登録し、その日の写しをPDFで残します。ページが後から消えても、写しで確かめられます。
-      image: bunken-desk-web.png
-      alt: ウェブ資料を登録する画面。ページの下に題名と公表日が出ている
-    - title: 読みながらマーカーとコメントを付ける
-      text: 内蔵ビューアーで文をなぞると、5色のマーカーやコメントを付けられます。PDFに保存されるので、Acrobatなどでも見られます。
+    - title: 読みながらマーカーを付ける
+      text: PDFにマーカーとコメントを付けて、そのまま保存できます。
       image: bunken-desk-viewer.png
       alt: 内蔵ビューアー。左にマーカーを付けたPDF、右にマーカーとコメントの一覧
-    - title: 引用したい文をカードに残す
-      text: 引用文、出典、頁を1枚のカードにまとめます。文献ごと、キーワードごとに読み返せて、出典を付けて原稿へコピーできます。
-      image: bunken-desk-cards.png
-      alt: 引用カードの画面。文献ごとにまとまったカードに、引用文、頁、キーワードが出ている
-    - title: カードを章の順に並べる
-      text: 「構成表」に章の見出しを作り、引用カードをドラッグして並べます。見出し、引用文、出典を、並べた順にWordへ貼り付けられます。
-      image: bunken-desk-outline.png
-      alt: 構成表の画面。章の見出しの下に引用カードが並んでいる
-    - title: 先行研究を表にして比べる
-      text: 文献ごとの問い、方法、結論などを「比較表」に並べ、Wordへ貼り付けられます。AIに下書きを頼むと、根拠にした原文が付くので、見比べて確かめられます。
-      image: bunken-desk-compare.png
-      alt: 比較表の画面。2件の文献の問い、対象、方法、結論が並んでいる
-    - title: 表紙を見ながら探す
-      text: 文献の一覧に、本とジャーナルの表紙が出ます。PDFがまだない文献は印で分かり、後からPDFを付けられます。出版日や追加日での並べ替えと、期間での絞り込みもできます。
-      image: bunken-desk-covers.png
-      alt: 文献の一覧。題名の横に表紙が並んでいる
     - title: 論文の中の言葉を探す
-      text: 登録したPDFの本文を横断して検索し、その言葉があるページを前後の文と一緒に表示します。
+      text: 登録したPDFの本文を、まとめて検索できます。
       image: bunken-desk-search.png
       alt: 全文検索の画面。2件の文献から、言葉のあるページが並んでいる
-    - title: キーワードで絞り込む
-      text: 文献に付けたキーワードを検索欄へドラッグして絞り込みます。複数を組み合わせることもできます。
-      image: bunken-desk-keywords.png
-      alt: 2つのキーワードで文献の一覧を絞り込んだ画面
+    - title: 引用したい文をカードに残す
+      text: 引用文、出典、頁を1枚のカードにまとめ、原稿へコピーできます。
+      image: bunken-desk-cards.png
+      alt: 引用カードの画面。文献ごとにまとまったカードに、引用文、頁、キーワードが出ている
+    - title: 先行研究を表にして比べる
+      text: 文献ごとの問い、方法、結論などを1つの表に並べられます。
+      image: bunken-desk-compare.png
+      alt: 比較表の画面。2件の文献の問い、対象、方法、結論が並んでいる
     - title: 参考文献リストを作る
-      text: APAやChicagoなどの書き方を選ぶと、論文ごとの参考文献リストができ、そのままWordに貼れます。
+      text: APAやChicagoなどの書き方でリストを作り、Wordに貼れます。
       image: bunken-desk-references.png
       alt: 引用スタイルの設定と、できあがった参考文献リスト
-    - title: 著者や年の誤りを見つける
-      text: 登録した著者、年、巻、号などを、公開のデータベースと手元のPDFに照らし合わせ、違う項目を一覧にします。直すのは、選んだ項目だけです。
-      image: bunken-desk-check.png
-      alt: 書誌情報の自動検査の画面。今の値と、調べた先の値が並んでいる
-    - title: 重複した文献を、PDFを残してまとめる
-      text: 出版社版と著者稿などが別々の文献になっている時に、PDFを全部残したまま1つのノートにまとめます。それぞれのPDFに名前を付けられ、間違えた時は元に戻せます。
-      image: bunken-desk-merge.png
-      alt: 重複をまとめる画面。3件のPDFに出版社版、著者稿、スキャン版の名前が付いている
-    - title: 投稿の締切を管理する
-      text: 論文のネタと投稿先を書いておくと、締切までの日数が出ます。投稿の予定日から、いつまでに何をするかを逆算できます。
-      image: bunken-desk-submissions.png
-      alt: 投稿の画面。ネタと投稿先、締切までの日数が並んでいる
-    - title: 手元のPDFにAIで質問する
-      text: 登録したPDFについて、AIに質問したり、キーワードを作らせたりできます。APIキーがなくても、ClaudeやChatGPTのアプリと1つのファイルをやり取りして使えます。
-      image: bunken-desk-ai-app.png
-      alt: AIのアプリに頼む時の画面。送る文をコピーするボタンと手順が並んでいる
   features:
-    - { name: プロジェクト, text: プロジェクトごとの文献と読書状況 }
-    - { name: 投稿, text: 投稿と発表の予定、論文のネタ、期限のお知らせ }
-    - { name: 文献, text: 登録済み文献の一覧、書誌情報の自動補完と自動検査、新しい文献に出会う }
-    - { name: 全文検索, text: PDFの本文とハイライトの検索 }
-    - { name: 引用カード, text: 引用する文章のカードと、章の順に並べる構成表 }
-    - { name: 読書メモ, text: 読んだ時のメモと、文献との結び付け }
-    - { name: 比較表, text: 先行研究の問い、方法、結論などを並べる表 }
-    - { name: 引用, text: 原稿の引用の点検、参考文献リスト }
-    - { name: 引用関係, text: 文献どうしの引用関係の図 }
-    - { name: キーワード・用語, text: キーワードの整理と、対訳表 }
+    - { name: プロジェクト, text: 論文ごとの文献と読書状況 }
+    - { name: 投稿, text: 投稿の予定と締切 }
+    - { name: 文献, text: 一覧、書誌の補完と検査 }
+    - { name: 全文検索, text: PDFの本文の検索 }
+    - { name: 引用カード, text: 引用文のカードと構成表 }
+    - { name: 読書メモ, text: 文献と結び付くメモ }
+    - { name: 比較表, text: 先行研究の比較 }
+    - { name: 引用, text: 引用の点検、参考文献リスト }
+    - { name: 引用関係, text: 文献どうしの引用の図 }
+    - { name: キーワード・用語, text: キーワードと対訳表 }
     - { name: 年表, text: 出来事の年表 }
-    - { name: 新着, text: 登録した語の新しい論文 }
-    - { name: 未登録PDF, text: まだ文献に登録していないPDF }
-    - { name: PDFの分類, text: PDFを分類する案と、移動 }
-    - { name: 重複, text: 重複している文献の整理、原著と日本語訳のまとめ、PDFを全部残すまとめ方 }
+    - { name: 新着, text: 新しい論文のお知らせ }
+    - { name: 未登録PDF, text: 登録していないPDF }
+    - { name: PDFの分類, text: 分類の案と移動 }
+    - { name: 重複, text: 重複した文献の整理 }
   notes:
-    - title: 保管庫の置き場所は、使う機器に合わせて最初に選んでください
-      text: ノートを入れるフォルダを、Obsidianでは保管庫と呼びます。Windowsを使う場合はOneDrive、MacとiPhone・iPadなどApple製品だけで使う場合はiCloudを推奨します。OneDriveに置いた保管庫は、iPhoneとiPadでは使えません。後から場所を変えるのは手間がかかります。
-    - title: iPhoneとiPadでは、使える機能が限られます
-      text: 文献の一覧、引用カード、読書メモ、投稿の締切などを見たり直したりできます。PDFの登録、本文の検索、マーカー、AIの機能はパソコンだけで使えます。最初に入れる時は、MacかWindowsのパソコンが必要です。
-    - title: AIは使わなくてもかまいません
-      text: 使う場合は、PDFの文章の一部がAIの会社へ渡ります。公開前の原稿や、個人情報を含む資料には使わないでください。アプリとやり取りする方法ではAPIの料金はかからず、アプリのプランで使える量の上限を使います。APIキーで直接送る方法では、使った分だけ各社から請求されます。初期設定では、1か月の概算が10ドルに達すると送信を止めます。
-    - title: 表紙は、インターネットから自動で探します
-      text: 誌名、ISBN、題名、著者の姓を、表紙を公開しているサイトへ送ります。見つからないものもあります。要らない時は、「文献」タブの「表紙」で「出さない」を選んでください。
-    - title: 個人が作ったプラグインです
-      text: Obsidianの公式の審査は受けておらず、自動更新もありません。新しい版は、受け取ったzipを設定の「ソフトの更新」で選ぶと入ります。大事なノートがある場合は、先に保管庫を複製してください。
+    - title: ノートとPDFの置き場所
+      text: Windowsを使う場合はOneDrive、Apple製品だけの場合はiCloudを推奨します。OneDriveに置くと、iPhoneとiPadでは使えません。
+    - title: iPhone・iPad
+      text: 一覧やメモの閲覧、編集など、一部の機能だけ使えます。最初の導入にはパソコンが必要です。
+    - title: AI
+      text: 使わなくてもかまいません。使う場合はPDFの文章の一部がAIの会社へ渡り、APIキーで使うと料金がかかります。
+    - title: 表紙の表示
+      text: 誌名、ISBN、題名、著者の姓を外部のサイトへ送って探します。設定で止められます。
+    - title: 審査とバックアップ
+      text: 個人が作ったプラグインで、Obsidianの公式の審査は受けていません。大事なノートは、先に複製してください。
   # Newest first, in the wording the author gave.
   history:
     - version: 1.10.0

@@ -27,10 +27,9 @@ author_profile: true
     </div>
   </div>
   {% endfor %}
-  <p class="tool__caption">画面は見本です。表示されている論文は架空のものです。画像を押すと拡大します。</p>
+  <p class="tool__caption">画面は見本で、論文は架空のものです。画像を押すと拡大します。</p>
 
   <h3>機能の一覧</h3>
-  <p>機能はタブに分かれていて、使わないものは隠せます。</p>
   <dl class="tool__features">
     {% for feature in tool.features %}
     <div><dt>{{ feature.name }}</dt><dd>{{ feature.text }}</dd></div>
@@ -49,14 +48,13 @@ author_profile: true
 
   <h3>使う前に</h3>
   {% for note in tool.notes %}
-  <p><strong>{{ note.title }}。</strong>{{ note.text }}</p>
+  <p><strong>{{ note.title }}:</strong> {{ note.text }}</p>
   {% endfor %}
 
   <div class="tool__get" id="{{ tool.id }}-download">
     <h3>ダウンロード</h3>
-    <p>申請フォームに必要事項をご記入ください。内容を確認のうえ、パスワードをメールでお知らせします。</p>
+    <p>申請フォームにご記入いただくと、確認のうえ、パスワードをメールでお知らせします。</p>
     <p><a class="btn" href="{{ tool.form }}" target="_blank" rel="noopener">申請フォームを開く</a></p>
-    <p class="tool__caption">Googleフォームが新しいタブで開きます。</p>
     {% if tool.file %}
     <form class="tool__download" data-file="{{ base_path }}/assets/tools/{{ tool.file | url_encode | replace: '+', '%20' }}.enc?v={{ site.time | date: '%s' }}" data-name="{{ tool.file | escape }}">
       <label for="{{ tool.id }}-password">届いたパスワード</label>
@@ -73,14 +71,21 @@ author_profile: true
   {% if tool.history %}
   <div class="tool__history" id="{{ tool.id }}-history">
     <h3>更新履歴</h3>
-    <table>
-      <thead><tr><th scope="col">版</th><th scope="col">主な変更</th></tr></thead>
-      <tbody>
-        {% for release in tool.history %}
-        <tr><th scope="row">{{ release.version }}</th><td>{{ release.changes }}</td></tr>
-        {% endfor %}
-      </tbody>
-    </table>
+    {% assign latest = tool.history | first %}
+    <p><strong>{{ latest.version }}</strong> {{ latest.changes }}</p>
+    {% if tool.history.size > 1 %}
+    <details>
+      <summary>以前の版</summary>
+      <table>
+        <thead><tr><th scope="col">版</th><th scope="col">主な変更</th></tr></thead>
+        <tbody>
+          {% for release in tool.history offset: 1 %}
+          <tr><th scope="row">{{ release.version }}</th><td>{{ release.changes }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    {% endif %}
   </div>
   {% endif %}
 </section>
