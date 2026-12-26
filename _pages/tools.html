@@ -72,14 +72,14 @@ author_profile: true
   <div class="tool__history" id="{{ tool.id }}-history">
     <h3>更新履歴</h3>
     {% assign latest = tool.history | first %}
-    <p><strong>{{ latest.version }}</strong> {{ latest.changes }}</p>
-    {% if tool.history.size > 1 %}
+    <p><strong>{{ latest.version }}</strong> {{ latest.summary | default: latest.changes }}</p>
+    {% if tool.history.size > 1 or latest.summary %}
     <details>
-      <summary>以前の版</summary>
+      <summary>すべての版</summary>
       <table>
         <thead><tr><th scope="col">版</th><th scope="col">主な変更</th></tr></thead>
         <tbody>
-          {% for release in tool.history offset: 1 %}
+          {% for release in tool.history %}
           <tr><th scope="row">{{ release.version }}</th><td>{{ release.changes }}</td></tr>
           {% endfor %}
         </tbody>
