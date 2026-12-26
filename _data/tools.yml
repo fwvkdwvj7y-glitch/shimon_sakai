@@ -5,8 +5,8 @@
   name: 文机_S
   english: "FUZUKUE_S: an Obsidian plugin for managing, annotating, searching and citing research PDFs on Windows and Mac, with a reduced set of features on iPhone and iPad. The interface is in Japanese."
   summary: 論文のPDFの登録から参考文献リストの作成までを、メモアプリObsidianの中で行えるプラグインです。
-  version: 1.11.0
-  file: FUZUKUE_S-1.11.0.zip
+  version: 2.0.0
+  file: FUZUKUE_S-2.0.0.zip
   form: https://forms.gle/2aZZ5f7nv6TxxBdVA
   guides:
     - file: bunken-desk/guide-mac.html
@@ -29,7 +29,7 @@
       image: bunken-desk-viewer.png
       alt: 内蔵ビューアー。左にマーカーを付けたPDF、右にマーカーとコメントの一覧
     - title: 論文の中の言葉を探す
-      text: 登録したPDFの本文を、まとめて検索できます。
+      text: 登録したPDFとWordファイルの本文を、まとめて検索できます。
       image: bunken-desk-search.png
       alt: 全文検索の画面。2件の文献から、言葉のあるページが並んでいる
     - title: 引用したい文をカードに残す
@@ -43,23 +43,15 @@
     - title: 参考文献リストを作る
       text: APAやChicagoなどの書き方でリストを作り、Wordに貼れます。
       image: bunken-desk-references.png
-      alt: 引用スタイルの設定と、できあがった参考文献リスト
+      alt: プロジェクトの参考文献リスト
   features:
-    - { name: プロジェクト, text: 論文ごとの文献と読書状況 }
-    - { name: 投稿, text: 投稿の予定と締切 }
-    - { name: 文献, text: 一覧、書誌の補完と検査、削除 }
-    - { name: 全文検索, text: PDFの本文の検索 }
-    - { name: 引用カード, text: 引用文のカードと構成表 }
-    - { name: 読書メモ, text: 文献と結び付くメモ }
-    - { name: 比較表, text: 先行研究の比較 }
-    - { name: 引用, text: 引用の点検、参考文献リスト }
-    - { name: 引用関係, text: 文献どうしの引用の図 }
-    - { name: キーワード・用語, text: キーワードと対訳表 }
-    - { name: 年表, text: 出来事の年表 }
-    - { name: 新着, text: 新しい論文のお知らせ }
-    - { name: 未登録PDF, text: 登録していないPDF }
-    - { name: PDFの分類, text: 分類の案と移動 }
-    - { name: 重複, text: 重複した文献の整理 }
+    - { name: プロジェクト, text: 論文ごとの原稿、先行研究、投稿の予定と締切 }
+    - { name: 文献, text: 一覧、書誌の補完と検査、あとで読むリスト、新着 }
+    - { name: 全文検索, text: PDFとWordファイルの本文の検索 }
+    - { name: 研究ノート, text: 引用カード、読書メモ、比較表、キーワード、年表 }
+    - { name: 引用, text: 引用の点検、参考文献リスト、引用関係の図 }
+    - { name: PDFの整理, text: 未登録PDF、分類、重複 }
+    - { name: 使い方, text: クイックスタートガイドと機能紹介 }
   notes:
     - title: ノートとPDFの置き場所
       text: Windowsを使う場合はOneDrive、Apple製品だけの場合はiCloudを推奨します。OneDriveに置くと、iPhoneとiPadでは使えません。
@@ -71,8 +63,18 @@
       text: 誌名、ISBN、題名、著者の姓を外部のサイトへ送って探します。設定で止められます。
     - title: 審査とバックアップ
       text: 個人が作ったプラグインで、Obsidianの公式の審査は受けていません。大事なノートは、先に複製してください。
-  # Newest first, in the wording the author gave.
+  # Newest first, in the wording the author gave. The page shows `summary` of the
+  # newest version if it has one, and folds the full list away.
   history:
+    - version: 2.0.0
+      summary: 画面を整理し、「やりたいことから探す」「クイックスタートガイド」「機能紹介」を加えました。WordとPowerPointの原稿の読み込み、先行研究の目的ごとの整理、あとで読むリスト、PDFの差し替えなどが使えます。
+      changes: 「使い方」のタブを加え、「クイックスタートガイド」と「機能紹介」を入れた。右上に「やりたいことから探す」を加え、全画面の見た目と言葉をそろえた。使わない連携（Word、Acrobat、Kindle、ProQuest、CiNii Researchなど）を、設定で消せるようにした。プロジェクトをタイルで並べ、「投稿」のタブをその中へ移した。WordとPowerPointの原稿を読み込み、引用と登録済みの文献を照らし合わせられるようにした。自分の研究成果を登録し、その参考文献から先行研究を加えられるようにした。先行研究を目的ごとに分け、メモを書けるようにした。「あとで読むリスト」、PDFの差し替え、PowerPointの登録、Kindleと図書館のページを開くボタン、DOIから書誌を入れるボタンを加えた。書誌の検査と補完を、編集の画面にまとめた。引用関係の図に、プロジェクトの円を重ねられるようにした。一次資料を国と組織ごとに見る画面を加えた（初めは無効）。プロジェクトを選び直した時に一覧から外れてしまうこと、画面の下の端が隠れること、引用関係の行が重なることなどの不具合を直した
+    - version: 1.13.0
+      changes: 上のタブを7つにまとめ、一覧のボタンを2つのメニューに整理した。条件を組み合わせる「詳細検索」、見出しでの並べ替え、条件の保存を加えた。WordファイルとCSVを登録し、付けられるようにし、Wordファイルの本文も検索できるようにした。外国語の文献を日本語で探せるようにした。手で入力して登録できるようにし、編者、翻訳者、原題の欄を加えた。ISBNから書誌を補い、ISBNのない本に番号を付けられるようにした（海外の本も）。引用する論文の撤回・訂正を確かめられるようにした。変更を1か所で元に戻せるようにし、バックアップの時期を知らせるようにした。電子書籍（Kindle、ProQuest）の印を加えた。登録済みの資料だった時に、その文献を開くボタンを出した。文献の詳細を整理し、拡大して見られるようにした。詳細の文字をコピーできるようにした。ウェブの写しの時間切れ、書誌の保存の後に詳細が閉じること、統合で紙媒体の印が失われること、登録の中止が効かないことがある不具合を直した
+    - version: 1.12.0
+      changes: 著者、出版年、発行機関などの書誌情報を、文献の詳細から手で入力、編集できるようにした
+    - version: 1.11.1
+      changes: Kindleのノートに画像の場所があっても、本の表紙が出ないことがあった不具合を直した
     - version: 1.11.0
       changes: 文献の一覧で、PDFあり、PDFなし、紙媒体を3種類の絵で見分けられるようにした。一覧で選んだ文献ノートを削除し、後から元に戻せるようにした
     - version: 1.10.0

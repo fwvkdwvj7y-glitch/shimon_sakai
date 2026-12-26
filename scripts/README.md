@@ -49,6 +49,6 @@ node scripts/add-tool.mjs path/to/tool-1.0.zip
 
 It makes a new password, prints it once, and stores it nowhere. Then set `file:`
 of that tool in `_data/tools.yml` to the original file name (`tool-1.0.zip`),
-and add the version to its `history:`.
+and add the version to its `history:` (a long entry can have a short `summary:`).
 Running it again makes a new password for the current file; copies encrypted
 with an old password stay in the git history.
